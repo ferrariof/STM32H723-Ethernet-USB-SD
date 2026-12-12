@@ -259,7 +259,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -693,7 +693,12 @@
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "a31dd0ae-7051-467e-8d44-c6e672d344fe",
+      "H7_RMII_CORE"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
