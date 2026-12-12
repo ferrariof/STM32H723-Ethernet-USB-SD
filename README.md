@@ -10,4 +10,4 @@ X2 25 MHz drives MCU PH0/PH1 and PLL1.
  Both crystals are populated;
 USB Power or via expansion
 ****
-Rwv2 adds SD card but 4 layers
+Rev2 adds SD card but 4 layers
