@@ -22,3 +22,4 @@ Both 25MHz crystals are populated;
 42 Pin 3x14 2.54mm expansion
 
 
+<img width="658" height="550" alt="image" src="https://github.com/user-attachments/assets/4b4af08c-6334-4543-ad8a-b41f81bf4bf1" />
