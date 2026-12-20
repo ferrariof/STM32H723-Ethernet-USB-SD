@@ -1,0 +1,78 @@
+{
+ "cli": "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+ "release board, as saved": {
+  "rows": 155,
+  "errors": 7,
+  "kinds": {
+   "tracks_crossing": 2,
+   "clearance": 4,
+   "hole_clearance": 1,
+   "silk_overlap": 48,
+   "silk_over_copper": 100
+  },
+  "error_kinds": {
+   "tracks_crossing": 2,
+   "clearance": 4,
+   "hole_clearance": 1
+  },
+  "refill_zones": false,
+  "save_board": false,
+  "errors_detail": [
+   "clearance: Track [/RXER_M] on In1.Cu, length 4.4030 mm / Zone [GND] on In1.Cu, priority 0",
+   "clearance: Track [/TD_P] on B.Cu, length 5.3981 mm / Zone [GND] on B.Cu, priority 0",
+   "clearance: Via [/TD_P] on F.Cu - B.Cu / Zone [GND] on B.Cu, priority 0",
+   "clearance: Via [/TD_P] on F.Cu - B.Cu / Zone [GND] on In1.Cu, priority 0",
+   "hole_clearance: Via [/TD_P] on F.Cu - B.Cu / Zone [GND] on B.Cu, priority 0",
+   "tracks_crossing: Track [/PB7] on B.Cu, length 17.1387 mm / Track [/RXD0_M] on B.Cu, length 4.6199 mm",
+   "tracks_crossing: Track [/PB9] on B.Cu, length 13.0079 mm / Track [/RXD0_M] on B.Cu, length 4.6199 mm"
+  ],
+  "unrouted": 0,
+  "parity": 0,
+  "multiset": "38b3cb88bcf5",
+  "board_sha256": "16c246d71c91"
+ },
+ "release board, zones refilled": {
+  "rows": 150,
+  "errors": 2,
+  "kinds": {
+   "tracks_crossing": 2,
+   "silk_overlap": 48,
+   "silk_over_copper": 100
+  },
+  "error_kinds": {
+   "tracks_crossing": 2
+  },
+  "refill_zones": true,
+  "save_board": false,
+  "errors_detail": [
+   "tracks_crossing: Track [/PB7] on B.Cu, length 17.1387 mm / Track [/RXD0_M] on B.Cu, length 4.6199 mm",
+   "tracks_crossing: Track [/PB9] on B.Cu, length 13.0079 mm / Track [/RXD0_M] on B.Cu, length 4.6199 mm"
+  ],
+  "unrouted": 0,
+  "parity": 0,
+  "multiset": "77d2dcef61a0",
+  "board_sha256": "16c246d71c91"
+ },
+ "release board, refilled then saved, re-run plain": {
+  "rows": 150,
+  "errors": 2,
+  "kinds": {
+   "tracks_crossing": 2,
+   "silk_overlap": 48,
+   "silk_over_copper": 100
+  },
+  "error_kinds": {
+   "tracks_crossing": 2
+  },
+  "refill_zones": false,
+  "save_board": false,
+  "errors_detail": [
+   "tracks_crossing: Track [/PB7] on B.Cu, length 17.1387 mm / Track [/RXD0_M] on B.Cu, length 4.6199 mm",
+   "tracks_crossing: Track [/PB9] on B.Cu, length 13.0079 mm / Track [/RXD0_M] on B.Cu, length 4.6199 mm"
+  ],
+  "unrouted": 0,
+  "parity": 0,
+  "multiset": "77d2dcef61a0",
+  "board_sha256": "7aa9149244aa"
+ }
+}

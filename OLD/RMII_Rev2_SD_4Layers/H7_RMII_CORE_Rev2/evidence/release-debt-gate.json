@@ -1,0 +1,136 @@
+{
+  "declared": {
+    "pads": [
+      "U4/21 /TD_P"
+    ],
+    "silk_rows": {
+      "silk_over_copper": 100,
+      "silk_overlap": 48
+    },
+    "unrouted": 1
+  },
+  "release_py": "C:\\Users\\Fabio\\Nextcloud\\Projects\\160_H7_RMII\\162_SD\\RMII_SD_Rev1\\hw\\release.py",
+  "reports": [
+    {
+      "counts": {
+        "by_type": {
+          "silk_over_copper": 100,
+          "silk_overlap": 48
+        },
+        "errors": 0,
+        "schematic_parity": 0,
+        "unconnected": 1,
+        "violations": 148,
+        "warnings": 148
+      },
+      "debt_closed_on_this_board": [],
+      "declared_closes_in": [
+        "Rev 1.1"
+      ],
+      "grade": {
+        "open": [
+          "/TD_P"
+        ],
+        "retire": [],
+        "undeclared": []
+      },
+      "hard_problems": [],
+      "label": "shipped-release-fab-package",
+      "report": "C:\\Users\\Fabio\\Nextcloud\\Projects\\160_H7_RMII\\162_SD\\RMII_SD_Rev1\\hw\\fab\\drc.json",
+      "verdict": "matches"
+    },
+    {
+      "counts": {
+        "by_type": {
+          "clearance": 4,
+          "hole_clearance": 1,
+          "silk_over_copper": 100,
+          "silk_overlap": 48,
+          "tracks_crossing": 2
+        },
+        "errors": 7,
+        "schematic_parity": 0,
+        "unconnected": 0,
+        "violations": 155,
+        "warnings": 148
+      },
+      "debt_closed_on_this_board": [
+        "U4/21 /TD_P"
+      ],
+      "declared_closes_in": [
+        "Rev 1.1"
+      ],
+      "grade": {
+        "open": [],
+        "retire": [
+          "U4/21 /TD_P"
+        ],
+        "undeclared": []
+      },
+      "hard_problems": [
+        "7 DRC error row(s): the release accepts zero violations of any non-declared category"
+      ],
+      "label": "released-board-file",
+      "report": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\h7core_sd\\tmp\\revcheck\\release-drc-relkv.json",
+      "verdict": "refused"
+    },
+    {
+      "counts": {
+        "by_type": {
+          "silk_over_copper": 100,
+          "silk_overlap": 48
+        },
+        "errors": 0,
+        "schematic_parity": 0,
+        "unconnected": 1,
+        "violations": 148,
+        "warnings": 148
+      },
+      "debt_closed_on_this_board": [],
+      "declared_closes_in": [
+        "Rev 1.1"
+      ],
+      "grade": {
+        "open": [
+          "/TD_P"
+        ],
+        "retire": [],
+        "undeclared": []
+      },
+      "hard_problems": [],
+      "label": "rebuild-board",
+      "report": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\h7core_sd\\tmp\\revcheck\\rebuild-drc.json",
+      "verdict": "matches"
+    },
+    {
+      "counts": {
+        "by_type": {
+          "silk_over_copper": 100,
+          "silk_overlap": 48
+        },
+        "errors": 0,
+        "schematic_parity": 0,
+        "unconnected": 0,
+        "violations": 148,
+        "warnings": 148
+      },
+      "debt_closed_on_this_board": [
+        "U4/21 /TD_P"
+      ],
+      "declared_closes_in": [
+        "Rev 1.1"
+      ],
+      "grade": {
+        "open": [],
+        "retire": [
+          "U4/21 /TD_P"
+        ],
+        "undeclared": []
+      },
+      "hard_problems": [],
+      "label": "beta-head",
+      "report": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\beta11\\H7_RMII_CORE_Rev1-drc.json",
+      "verdict": "debt_closed"
+    }
+  ]
+}

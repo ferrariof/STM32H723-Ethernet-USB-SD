@@ -1,0 +1,452 @@
+{
+  "attributed_board": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\faborig\\stage\\H7_RMII_CORE_Rev1.kicad_pcb",
+  "attributed_to": "c",
+  "commands": [
+    [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "gerbers",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts,Dwgs.User,Cmts.User,Eco2.User,Margin",
+      "--subtract-soldermask",
+      "--check-zones"
+    ],
+    [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--excellon-units",
+      "mm",
+      "--drill-origin",
+      "absolute",
+      "--excellon-separate-th",
+      "--generate-map",
+      "--map-format",
+      "pdf"
+    ],
+    [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "--exclude-dnp"
+    ],
+    [
+      "kicad-cli",
+      "pcb",
+      "drc",
+      "--severity-all",
+      "--schematic-parity",
+      "--format",
+      "json"
+    ]
+  ],
+  "controls": {
+    "a": {
+      "board": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\relkv\\H7_RMII_CORE_Rev1.kicad_pcb",
+      "board_sha256": "16c246d71c9126cf4d537d202e51f34d923f80d269f3f7e5f1c66632b97a061d",
+      "files": 22,
+      "stem": "H7_RMII_CORE_Rev1"
+    },
+    "b": {
+      "board": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\h7core_sd\\proj\\sdcore.kicad_pcb",
+      "board_sha256": "607410de15c0db4fbb998587f7c9d76e43f785380070619fb9f7d1c485b9dd3f",
+      "files": 22,
+      "stem": "sdcore"
+    },
+    "c": {
+      "board": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\faborig\\stage\\H7_RMII_CORE_Rev1.kicad_pcb",
+      "board_sha256": "607410de15c0db4fbb998587f7c9d76e43f785380070619fb9f7d1c485b9dd3f",
+      "files": 22,
+      "stem": "H7_RMII_CORE_Rev1"
+    }
+  },
+  "deciding_files": [
+    "drill/PTH-drl_map.pdf",
+    "drill/PTH.drl",
+    "gerbers/B_Cu.gbl",
+    "gerbers/F_Cu.gtl",
+    "gerbers/In1_Cu.g1",
+    "gerbers/In2_Cu.g2",
+    "gerbers/job.gbrjob",
+    "root/drc.json"
+  ],
+  "normalised_away": [
+    "CreationDate, ProjectId",
+    "M48 CreationDate + DRILL-file date",
+    "TF.CreationDate + G04 + TF.ProjectId",
+    "content streams (31 inflated), page objects dropped",
+    "content streams (34 inflated), page objects dropped",
+    "everything but rule, severity, coordinates",
+    "nothing, raw bytes"
+  ],
+  "rows": [
+    {
+      "bytes": 12478,
+      "controls_agree": true,
+      "file": "drill/NPTH-drl_map.pdf",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "content streams (31 inflated), page objects dropped",
+      "sha": "0bf83159987a0f341be6",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 471,
+      "controls_agree": true,
+      "file": "drill/NPTH.drl",
+      "matches": "all",
+      "name_tag": [],
+      "normalised": "M48 CreationDate + DRILL-file date",
+      "sha": "8e412b2f867ab22082aa",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 25650,
+      "controls_agree": false,
+      "file": "drill/PTH-drl_map.pdf",
+      "matches": "b+c",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "content streams (34 inflated), page objects dropped",
+      "sha": "9e7b67e3370c705d1eef",
+      "verdicts": [
+        "differs",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 3816,
+      "controls_agree": false,
+      "file": "drill/PTH.drl",
+      "matches": "b+c",
+      "name_tag": [],
+      "normalised": "M48 CreationDate + DRILL-file date",
+      "sha": "973017f66157145b774d",
+      "verdicts": [
+        "differs",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 201639,
+      "controls_agree": false,
+      "file": "gerbers/B_Cu.gbl",
+      "matches": "b+c",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "30d294a7ec9278684cf5",
+      "verdicts": [
+        "differs",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 2800,
+      "controls_agree": true,
+      "file": "gerbers/B_Mask.gbs",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "05bb697c0ec91a0aa88b",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 477,
+      "controls_agree": true,
+      "file": "gerbers/B_Paste.gbp",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "91ca6a6de87930be80be",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 2812,
+      "controls_agree": true,
+      "file": "gerbers/B_Silkscreen.gbo",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "9b9ddcb570d3eb6468c7",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 650,
+      "controls_agree": true,
+      "file": "gerbers/Edge_Cuts.gm1",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "84e4476084c11dbc1d93",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 67798,
+      "controls_agree": false,
+      "file": "gerbers/F_Cu.gtl",
+      "matches": "b+c",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "eca27ee58a6b99e63496",
+      "verdicts": [
+        "differs",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 14296,
+      "controls_agree": true,
+      "file": "gerbers/F_Mask.gts",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "52b88acde527eba33f4c",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 12525,
+      "controls_agree": true,
+      "file": "gerbers/F_Paste.gtp",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "651491af61f4f8fb87bc",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 130417,
+      "controls_agree": true,
+      "file": "gerbers/F_Silkscreen.gto",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "20e9b371aa18047f4a7f",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 132041,
+      "controls_agree": false,
+      "file": "gerbers/In1_Cu.g1",
+      "matches": "b+c",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "b6c7e8052775f16d0e9b",
+      "verdicts": [
+        "differs",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 139251,
+      "controls_agree": false,
+      "file": "gerbers/In2_Cu.g2",
+      "matches": "b+c",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "c9275f8d03265b385db0",
+      "verdicts": [
+        "differs",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 449,
+      "controls_agree": true,
+      "file": "gerbers/Margin.gbr",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "0257204a9316977d37e6",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 452,
+      "controls_agree": true,
+      "file": "gerbers/User_Comments.gbr",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "457e9e07fa6fcce5e26e",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 704,
+      "controls_agree": true,
+      "file": "gerbers/User_Drawings.gbr",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "d73d5f8dcf4ab67d0c87",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 449,
+      "controls_agree": true,
+      "file": "gerbers/User_Eco2.gbr",
+      "matches": "all",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "TF.CreationDate + G04 + TF.ProjectId",
+      "sha": "2caf14a5c2c3fb779b96",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 4370,
+      "controls_agree": false,
+      "file": "gerbers/job.gbrjob",
+      "matches": "a+c",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "CreationDate, ProjectId",
+      "sha": "b7d3a395f314e404ca16",
+      "verdicts": [
+        "SAME",
+        "differs",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 123747,
+      "controls_agree": false,
+      "file": "root/drc.json",
+      "matches": "b+c",
+      "name_tag": [
+        "H7_RMII_CORE_Rev1"
+      ],
+      "normalised": "everything but rule, severity, coordinates",
+      "sha": "02701131613fdf957d9b",
+      "verdicts": [
+        "differs",
+        "SAME",
+        "SAME"
+      ]
+    },
+    {
+      "bytes": 4883,
+      "controls_agree": true,
+      "file": "root/pos.csv",
+      "matches": "all",
+      "name_tag": [],
+      "normalised": "nothing, raw bytes",
+      "sha": "0f6fc0e753b6ef0ca34a",
+      "verdicts": [
+        "SAME",
+        "SAME",
+        "SAME"
+      ]
+    }
+  ],
+  "shipped": "C:\\Users\\Fabio\\Nextcloud\\Projects\\160_H7_RMII\\162_SD\\RMII_SD_Rev1\\hw\\fab",
+  "tally": {
+    "a": 0,
+    "a+c": 1,
+    "all": 14,
+    "b": 0,
+    "b+c": 7,
+    "c": 0,
+    "neither": 0
+  },
+  "unexplained_files": []
+}

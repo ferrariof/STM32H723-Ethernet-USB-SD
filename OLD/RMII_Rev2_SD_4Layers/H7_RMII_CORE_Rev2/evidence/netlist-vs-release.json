@@ -1,0 +1,35 @@
+{
+ "inputs": {
+  "head_schematic": {
+   "path": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\beta11\\H7_RMII_CORE_Rev1.kicad_sch",
+   "sha256": "13d4fe0530f6018ef4e0d5d6b8c5661a43fffa5afec88e3b82e275adc7181bc3"
+  },
+  "release_schematic": {
+   "path": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\relkv\\H7_RMII_CORE_Rev1.kicad_sch",
+   "sha256": "7bf5c214192ca24715cb05288743b08085a946c95afd141e7ce6c27f4fbb6b1e"
+  }
+ },
+ "method": "Konnect export_netlist_summary on each file, then compared pin-by-pin on (reference, pin number) -> net, plus the sets of net names and of references",
+ "result": {
+  "differing_examples": [],
+  "head": {
+   "components": 209,
+   "nets": 73,
+   "pins": 470
+  },
+  "netlist_identical": true,
+  "nets_only_in_head": [],
+  "nets_only_in_release": [],
+  "pins_compared": 470,
+  "pins_differing": 0,
+  "refs_only_in_head": [],
+  "refs_only_in_release": [],
+  "release": {
+   "components": 209,
+   "nets": 73,
+   "pins": 470
+  },
+  "tool": "konnect export_netlist_summary"
+ },
+ "what": "netlist of the beta head schematic against the shipped release schematic"
+}

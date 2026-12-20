@@ -1,0 +1,6270 @@
+{
+  "violations": [
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 41.82,
+        "y": 16.9766
+      },
+      "items": [
+        {
+          "description": "Reference field of R21",
+          "pos": {
+            "x": 41.82,
+            "y": 16.9766
+          },
+          "uuid": "5380857b-3b8e-451a-a69d-df04f242378d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R21",
+            "uuid": "001a5fcc-59bb-495b-a64f-54f9758e7a15"
+          }
+        },
+        {
+          "description": "Segment of J5 on F.Silkscreen",
+          "pos": {
+            "x": 34.94,
+            "y": 17.0866
+          },
+          "uuid": "6dca5ef1-2922-4900-956f-465401406b9d",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J5",
+            "uuid": "80830a1e-8c31-4c52-852d-d3b91e138950"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0955 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.48,
+        "y": 21.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of U2",
+          "pos": {
+            "x": 29.48,
+            "y": 21.4766
+          },
+          "uuid": "66219d3e-39e3-43f2-be23-ce29048f5d16",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        },
+        {
+          "description": "Segment of TP2 on F.Silkscreen",
+          "pos": {
+            "x": 30.52,
+            "y": 19.55
+          },
+          "uuid": "af3a7b81-d73c-41a6-9a26-a0cd371514ed",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0979 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.48,
+        "y": 21.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of U2",
+          "pos": {
+            "x": 29.48,
+            "y": 21.4766
+          },
+          "uuid": "66219d3e-39e3-43f2-be23-ce29048f5d16",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        },
+        {
+          "description": "Segment of TP2 on F.Silkscreen",
+          "pos": {
+            "x": 30.52,
+            "y": 21.45
+          },
+          "uuid": "90f055b1-dd17-4612-bb35-b67f924c3227",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.48,
+        "y": 21.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of U2",
+          "pos": {
+            "x": 29.48,
+            "y": 21.4766
+          },
+          "uuid": "66219d3e-39e3-43f2-be23-ce29048f5d16",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        },
+        {
+          "description": "Segment of TP2 on F.Silkscreen",
+          "pos": {
+            "x": 28.62,
+            "y": 21.45
+          },
+          "uuid": "a6c5a217-3387-4f69-9dff-2bbc62df80a2",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.57,
+        "y": 22.148
+      },
+      "items": [
+        {
+          "description": "Reference field of TP2",
+          "pos": {
+            "x": 29.57,
+            "y": 22.148
+          },
+          "uuid": "2a6cac46-0879-4b09-b504-79bb5a1e49b8",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        },
+        {
+          "description": "Reference field of U2",
+          "pos": {
+            "x": 29.48,
+            "y": 21.4766
+          },
+          "uuid": "66219d3e-39e3-43f2-be23-ce29048f5d16",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0200 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.57,
+        "y": 22.148
+      },
+      "items": [
+        {
+          "description": "Reference field of TP2",
+          "pos": {
+            "x": 29.57,
+            "y": 22.148
+          },
+          "uuid": "2a6cac46-0879-4b09-b504-79bb5a1e49b8",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        },
+        {
+          "description": "Segment of TP2 on F.Silkscreen",
+          "pos": {
+            "x": 28.62,
+            "y": 21.45
+          },
+          "uuid": "a6c5a217-3387-4f69-9dff-2bbc62df80a2",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0178 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.57,
+        "y": 22.148
+      },
+      "items": [
+        {
+          "description": "Reference field of TP2",
+          "pos": {
+            "x": 29.57,
+            "y": 22.148
+          },
+          "uuid": "2a6cac46-0879-4b09-b504-79bb5a1e49b8",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        },
+        {
+          "description": "Segment of TP2 on F.Silkscreen",
+          "pos": {
+            "x": 30.52,
+            "y": 19.55
+          },
+          "uuid": "af3a7b81-d73c-41a6-9a26-a0cd371514ed",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0765 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 32.82,
+        "y": 7.87
+      },
+      "items": [
+        {
+          "description": "Reference field of C34",
+          "pos": {
+            "x": 32.82,
+            "y": 7.87
+          },
+          "uuid": "7cbe5caa-04d1-4ebf-bf56-ac016339599b",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C34",
+            "uuid": "1b0d3d2a-bc5b-480b-b22f-1e50d61377f7"
+          }
+        },
+        {
+          "description": "Reference field of FB3",
+          "pos": {
+            "x": 34.41,
+            "y": 9.73
+          },
+          "uuid": "a082b036-b46e-4454-b990-69bdf2e3b22b",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB3",
+            "uuid": "c231ae2d-6ccd-4751-a0bd-1b40f4d626fb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0977 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 32.82,
+        "y": 7.87
+      },
+      "items": [
+        {
+          "description": "Reference field of C34",
+          "pos": {
+            "x": 32.82,
+            "y": 7.87
+          },
+          "uuid": "7cbe5caa-04d1-4ebf-bf56-ac016339599b",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C34",
+            "uuid": "1b0d3d2a-bc5b-480b-b22f-1e50d61377f7"
+          }
+        },
+        {
+          "description": "Reference field of C35",
+          "pos": {
+            "x": 32.82,
+            "y": 6.62
+          },
+          "uuid": "ef2bf8ae-bb46-48a8-a26a-b32732f602a7",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C35",
+            "uuid": "09885658-daea-45d6-842a-952feb8ab136"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 34.94,
+        "y": 12.0666
+      },
+      "items": [
+        {
+          "description": "Segment of J5 on F.Silkscreen",
+          "pos": {
+            "x": 34.94,
+            "y": 12.0666
+          },
+          "uuid": "694b7d69-54ba-4bcc-a5c7-87bef6f9d497",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J5",
+            "uuid": "80830a1e-8c31-4c52-852d-d3b91e138950"
+          }
+        },
+        {
+          "description": "Reference field of FB3",
+          "pos": {
+            "x": 34.41,
+            "y": 9.73
+          },
+          "uuid": "a082b036-b46e-4454-b990-69bdf2e3b22b",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB3",
+            "uuid": "c231ae2d-6ccd-4751-a0bd-1b40f4d626fb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 32.927836,
+        "y": 6.35
+      },
+      "items": [
+        {
+          "description": "Segment of C34 on F.Silkscreen",
+          "pos": {
+            "x": 32.927836,
+            "y": 6.35
+          },
+          "uuid": "7743744a-4c4a-4827-a5a0-8cf956a75840",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C34",
+            "uuid": "1b0d3d2a-bc5b-480b-b22f-1e50d61377f7"
+          }
+        },
+        {
+          "description": "Reference field of C35",
+          "pos": {
+            "x": 32.82,
+            "y": 6.62
+          },
+          "uuid": "ef2bf8ae-bb46-48a8-a26a-b32732f602a7",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C35",
+            "uuid": "09885658-daea-45d6-842a-952feb8ab136"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 32.927836,
+        "y": 7.07
+      },
+      "items": [
+        {
+          "description": "Segment of C34 on F.Silkscreen",
+          "pos": {
+            "x": 32.927836,
+            "y": 7.07
+          },
+          "uuid": "28b676e0-0337-466b-a29d-7fd7dfea0304",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C34",
+            "uuid": "1b0d3d2a-bc5b-480b-b22f-1e50d61377f7"
+          }
+        },
+        {
+          "description": "Reference field of C35",
+          "pos": {
+            "x": 32.82,
+            "y": 6.62
+          },
+          "uuid": "ef2bf8ae-bb46-48a8-a26a-b32732f602a7",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C35",
+            "uuid": "09885658-daea-45d6-842a-952feb8ab136"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 9.88,
+        "y": 24.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of U4",
+          "pos": {
+            "x": 9.88,
+            "y": 24.2266
+          },
+          "uuid": "98bb7e9b-fd51-4be1-b604-d4d9d3b1ea01",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        },
+        {
+          "description": "Reference field of R10",
+          "pos": {
+            "x": 10.07,
+            "y": 25.14
+          },
+          "uuid": "b17c437f-6c47-4de3-a116-0e634a15a399",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0991 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 10.07,
+        "y": 25.14
+      },
+      "items": [
+        {
+          "description": "Reference field of R10",
+          "pos": {
+            "x": 10.07,
+            "y": 25.14
+          },
+          "uuid": "b17c437f-6c47-4de3-a116-0e634a15a399",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Segment of U4 on F.Silkscreen",
+          "pos": {
+            "x": 11.515,
+            "y": 25.4466
+          },
+          "uuid": "f72712b1-43db-4760-8679-3adea3c8a865",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0564 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 12.7266,
+        "y": 24.82
+      },
+      "items": [
+        {
+          "description": "Reference field of R15",
+          "pos": {
+            "x": 12.7266,
+            "y": 24.82
+          },
+          "uuid": "0635e205-c095-4162-8b48-f3030a9b44cc",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R15",
+            "uuid": "3bf6e396-de75-44c7-a3a8-8826fe73361c"
+          }
+        },
+        {
+          "description": "Segment of U4 on F.Silkscreen",
+          "pos": {
+            "x": 11.99,
+            "y": 25.4466
+          },
+          "uuid": "a47a20e7-1edd-41b3-9b74-263d0929c619",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 13.32,
+        "y": 30.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of R18",
+          "pos": {
+            "x": 13.32,
+            "y": 30.2266
+          },
+          "uuid": "3b6aa317-c6da-47d4-95b2-d0db69338762",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R18",
+            "uuid": "9b727468-475c-4021-924c-232786e3d371"
+          }
+        },
+        {
+          "description": "Segment of U4 on F.Silkscreen",
+          "pos": {
+            "x": 11.99,
+            "y": 29.6666
+          },
+          "uuid": "ea23bb76-9292-4d0c-acbc-8158c6f7e7c1",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0918 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 10.223641,
+        "y": 24.35
+      },
+      "items": [
+        {
+          "description": "Segment of R10 on F.Silkscreen",
+          "pos": {
+            "x": 10.223641,
+            "y": 24.35
+          },
+          "uuid": "569d09e5-b9a0-49c9-9181-e6816331052c",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Reference field of U4",
+          "pos": {
+            "x": 9.88,
+            "y": 24.2266
+          },
+          "uuid": "98bb7e9b-fd51-4be1-b604-d4d9d3b1ea01",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0046 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 10.223641,
+        "y": 23.59
+      },
+      "items": [
+        {
+          "description": "Segment of R10 on F.Silkscreen",
+          "pos": {
+            "x": 10.223641,
+            "y": 23.59
+          },
+          "uuid": "3b36fd2c-18ae-4628-ab59-97cabf61e0a4",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Reference field of U4",
+          "pos": {
+            "x": 9.88,
+            "y": 24.2266
+          },
+          "uuid": "98bb7e9b-fd51-4be1-b604-d4d9d3b1ea01",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 2.6566,
+        "y": 16.22
+      },
+      "items": [
+        {
+          "description": "Segment of J2 on F.Silkscreen",
+          "pos": {
+            "x": 2.6566,
+            "y": 16.22
+          },
+          "uuid": "815af9e9-699a-46f0-9b65-e8ea01c1bf36",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J2",
+            "uuid": "8a74ad14-f49e-493b-afc8-7e8bf6125690"
+          }
+        },
+        {
+          "description": "Reference field of R14",
+          "pos": {
+            "x": 3.57,
+            "y": 22.7266
+          },
+          "uuid": "c8bab915-1987-4bc9-b932-723ff2c879ef",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R14",
+            "uuid": "162b1e6e-4e39-45eb-89e5-d265739d0821"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 2.6566,
+        "y": 22.47
+      },
+      "items": [
+        {
+          "description": "Segment of J2 on F.Silkscreen",
+          "pos": {
+            "x": 2.6566,
+            "y": 22.47
+          },
+          "uuid": "8fc5f7ed-dbf6-427f-a634-9c3a3d366674",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J2",
+            "uuid": "8a74ad14-f49e-493b-afc8-7e8bf6125690"
+          }
+        },
+        {
+          "description": "Reference field of R13",
+          "pos": {
+            "x": 6.32,
+            "y": 22.7266
+          },
+          "uuid": "a4e1fa1a-20d7-48f6-8f56-9ea8a37bff11",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R13",
+            "uuid": "d0bec1b1-8e65-49d8-943f-d9f15dba45b0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0583 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 2.6566,
+        "y": 22.47
+      },
+      "items": [
+        {
+          "description": "Segment of J2 on F.Silkscreen",
+          "pos": {
+            "x": 2.6566,
+            "y": 22.47
+          },
+          "uuid": "8fc5f7ed-dbf6-427f-a634-9c3a3d366674",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J2",
+            "uuid": "8a74ad14-f49e-493b-afc8-7e8bf6125690"
+          }
+        },
+        {
+          "description": "Reference field of R14",
+          "pos": {
+            "x": 3.57,
+            "y": 22.7266
+          },
+          "uuid": "c8bab915-1987-4bc9-b932-723ff2c879ef",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R14",
+            "uuid": "162b1e6e-4e39-45eb-89e5-d265739d0821"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0957 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 18.7266,
+        "y": 25.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C29",
+          "pos": {
+            "x": 18.7266,
+            "y": 25.32
+          },
+          "uuid": "5702383a-a0dd-4ddc-ac40-6f08deef67c0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C29",
+            "uuid": "5e061afc-fad1-4ce9-9e13-0b61ab2edf96"
+          }
+        },
+        {
+          "description": "Reference field of X2",
+          "pos": {
+            "x": 19.7,
+            "y": 25.35
+          },
+          "uuid": "e5dbe8f8-4e56-431b-89c3-d1be3f53ad93",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X2",
+            "uuid": "eb6779b7-019f-4428-93ed-6ec8f2e23089"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 19.7,
+        "y": 25.35
+      },
+      "items": [
+        {
+          "description": "Reference field of X2",
+          "pos": {
+            "x": 19.7,
+            "y": 25.35
+          },
+          "uuid": "e5dbe8f8-4e56-431b-89c3-d1be3f53ad93",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X2",
+            "uuid": "eb6779b7-019f-4428-93ed-6ec8f2e23089"
+          }
+        },
+        {
+          "description": "Segment of C29 on F.Silkscreen",
+          "pos": {
+            "x": 20.2466,
+            "y": 25.427836
+          },
+          "uuid": "faf55d99-a9d7-4352-a332-204ba65e09a8",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C29",
+            "uuid": "5e061afc-fad1-4ce9-9e13-0b61ab2edf96"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 26.62058,
+        "y": 20.47
+      },
+      "items": [
+        {
+          "description": "Segment of C14 on F.Silkscreen",
+          "pos": {
+            "x": 26.62058,
+            "y": 20.47
+          },
+          "uuid": "1a55048d-fadf-46b5-ae0a-17e4743bfe39",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        },
+        {
+          "description": "Reference field of C15",
+          "pos": {
+            "x": 26.48,
+            "y": 20.66
+          },
+          "uuid": "8d33e6e3-b4f3-4e59-b012-dd688ccdd07d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C15",
+            "uuid": "8c11d8df-6b7d-4b80-8950-8c0aca917511"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0837 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 47.7266,
+        "y": 29.93
+      },
+      "items": [
+        {
+          "description": "Reference field of R1",
+          "pos": {
+            "x": 47.7266,
+            "y": 29.93
+          },
+          "uuid": "4b7d7bea-f980-4482-8022-ebd727e71afc",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "1a43831e-1410-484b-8c32-b72f406345fb"
+          }
+        },
+        {
+          "description": "Reference field of J1",
+          "pos": {
+            "x": 48.575,
+            "y": 30.07
+          },
+          "uuid": "572700c1-0c17-4b76-827b-d7cfcfb4b273",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 48.575,
+        "y": 30.07
+      },
+      "items": [
+        {
+          "description": "Reference field of J1",
+          "pos": {
+            "x": 48.575,
+            "y": 30.07
+          },
+          "uuid": "572700c1-0c17-4b76-827b-d7cfcfb4b273",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        },
+        {
+          "description": "Segment of R1 on F.Silkscreen",
+          "pos": {
+            "x": 48.5166,
+            "y": 30.083641
+          },
+          "uuid": "f93e0f50-48a1-4475-b7ec-86011a46c01b",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "1a43831e-1410-484b-8c32-b72f406345fb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 42.93,
+        "y": 35.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of R2",
+          "pos": {
+            "x": 42.93,
+            "y": 35.2266
+          },
+          "uuid": "04d9be1a-4b1b-4fe6-b702-48f0096a4104",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R2",
+            "uuid": "54f39f10-bdf5-43c0-b00c-81204a02abbf"
+          }
+        },
+        {
+          "description": "Segment of J1 on F.Silkscreen",
+          "pos": {
+            "x": 44.71,
+            "y": 34.77
+          },
+          "uuid": "b30b6530-2bc4-41f3-b88b-db4441e09a5e",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0298 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 3.416359,
+        "y": 23.5166
+      },
+      "items": [
+        {
+          "description": "Segment of R14 on F.Silkscreen",
+          "pos": {
+            "x": 3.416359,
+            "y": 23.5166
+          },
+          "uuid": "1454b985-b22b-4717-960b-d233bfbe63f6",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R14",
+            "uuid": "162b1e6e-4e39-45eb-89e5-d265739d0821"
+          }
+        },
+        {
+          "description": "Reference field of C26",
+          "pos": {
+            "x": 3.57,
+            "y": 24.2266
+          },
+          "uuid": "f1f19b33-aac7-47b5-9e63-03dc7c322191",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C26",
+            "uuid": "a8cc7957-685b-445a-8152-3721730341fb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0637 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 3.416359,
+        "y": 24.2766
+      },
+      "items": [
+        {
+          "description": "Segment of R14 on F.Silkscreen",
+          "pos": {
+            "x": 3.416359,
+            "y": 24.2766
+          },
+          "uuid": "39096544-a863-4d96-86f3-48429a1f5593",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R14",
+            "uuid": "162b1e6e-4e39-45eb-89e5-d265739d0821"
+          }
+        },
+        {
+          "description": "Reference field of C26",
+          "pos": {
+            "x": 3.57,
+            "y": 24.2266
+          },
+          "uuid": "f1f19b33-aac7-47b5-9e63-03dc7c322191",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C26",
+            "uuid": "a8cc7957-685b-445a-8152-3721730341fb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0322 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 2.62,
+        "y": 31.57
+      },
+      "items": [
+        {
+          "description": "Reference field of C28",
+          "pos": {
+            "x": 2.62,
+            "y": 31.57
+          },
+          "uuid": "9c000868-1f24-4fc0-9bcf-c98799151ca9",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C28",
+            "uuid": "9573b620-6102-46f6-a298-362e73e12857"
+          }
+        },
+        {
+          "description": "Segment of X1 on F.Silkscreen",
+          "pos": {
+            "x": 3.2166,
+            "y": 30.41
+          },
+          "uuid": "a7c0be63-8515-4a60-91ae-8b86383ccc8c",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X1",
+            "uuid": "b9d13d84-3d41-4f0c-89ff-7760785dc013"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0893 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 3.37,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C27",
+          "pos": {
+            "x": 3.37,
+            "y": 28.32
+          },
+          "uuid": "53fc5403-5fd4-4e6d-b46c-4d9dca48230b",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C27",
+            "uuid": "929de7a8-42e9-4f31-8003-c4db75dc7bff"
+          }
+        },
+        {
+          "description": "Reference field of X1",
+          "pos": {
+            "x": 2.4766,
+            "y": 28.35
+          },
+          "uuid": "70415401-3707-437f-9b99-b2d67e2391bb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X1",
+            "uuid": "b9d13d84-3d41-4f0c-89ff-7760785dc013"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 2.4766,
+        "y": 28.35
+      },
+      "items": [
+        {
+          "description": "Reference field of X1",
+          "pos": {
+            "x": 2.4766,
+            "y": 28.35
+          },
+          "uuid": "70415401-3707-437f-9b99-b2d67e2391bb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X1",
+            "uuid": "b9d13d84-3d41-4f0c-89ff-7760785dc013"
+          }
+        },
+        {
+          "description": "Segment of C27 on F.Silkscreen",
+          "pos": {
+            "x": 1.85,
+            "y": 28.212164
+          },
+          "uuid": "b2545250-cf35-44c4-ab8e-8a3d0c351f9c",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C27",
+            "uuid": "929de7a8-42e9-4f31-8003-c4db75dc7bff"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0762 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 6.32,
+        "y": 22.7266
+      },
+      "items": [
+        {
+          "description": "Reference field of R13",
+          "pos": {
+            "x": 6.32,
+            "y": 22.7266
+          },
+          "uuid": "a4e1fa1a-20d7-48f6-8f56-9ea8a37bff11",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R13",
+            "uuid": "d0bec1b1-8e65-49d8-943f-d9f15dba45b0"
+          }
+        },
+        {
+          "description": "Reference field of R14",
+          "pos": {
+            "x": 3.57,
+            "y": 22.7266
+          },
+          "uuid": "c8bab915-1987-4bc9-b932-723ff2c879ef",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R14",
+            "uuid": "162b1e6e-4e39-45eb-89e5-d265739d0821"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 17.85,
+        "y": 34.462164
+      },
+      "items": [
+        {
+          "description": "Segment of C16 on F.Silkscreen",
+          "pos": {
+            "x": 17.85,
+            "y": 34.462164
+          },
+          "uuid": "59ba06db-d247-42fd-8098-41491f3ea8cf",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C16",
+            "uuid": "ae7c2822-e449-4dc4-8652-0079a85ae60e"
+          }
+        },
+        {
+          "description": "Reference field of C32",
+          "pos": {
+            "x": 18.12,
+            "y": 34.57
+          },
+          "uuid": "7c5aaecb-cb8c-4bbd-88fb-265f1e5b555a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C32",
+            "uuid": "0ab6726c-7238-4ffd-823f-d5748aca7d98"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0436 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 18.12,
+        "y": 34.57
+      },
+      "items": [
+        {
+          "description": "Reference field of C32",
+          "pos": {
+            "x": 18.12,
+            "y": 34.57
+          },
+          "uuid": "7c5aaecb-cb8c-4bbd-88fb-265f1e5b555a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C32",
+            "uuid": "0ab6726c-7238-4ffd-823f-d5748aca7d98"
+          }
+        },
+        {
+          "description": "Segment of C16 on F.Silkscreen",
+          "pos": {
+            "x": 18.57,
+            "y": 34.462164
+          },
+          "uuid": "a482c10c-926e-4a88-abe2-cab39914a302",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C16",
+            "uuid": "ae7c2822-e449-4dc4-8652-0079a85ae60e"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0480 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 19.37,
+        "y": 34.57
+      },
+      "items": [
+        {
+          "description": "Reference field of C16",
+          "pos": {
+            "x": 19.37,
+            "y": 34.57
+          },
+          "uuid": "0969d784-2a74-4b4e-8ddb-cfb257560554",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C16",
+            "uuid": "ae7c2822-e449-4dc4-8652-0079a85ae60e"
+          }
+        },
+        {
+          "description": "Segment of FB2 on F.Silkscreen",
+          "pos": {
+            "x": 19.22,
+            "y": 34.317221
+          },
+          "uuid": "4543ce1d-066c-4a01-aa71-545d3c069bab",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0327 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 20.898,
+        "y": 31.07
+      },
+      "items": [
+        {
+          "description": "Reference field of TP1",
+          "pos": {
+            "x": 20.898,
+            "y": 31.07
+          },
+          "uuid": "5526d098-2770-4200-b4f0-29230de9126a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        },
+        {
+          "description": "Segment of TP1 on F.Silkscreen",
+          "pos": {
+            "x": 18.3,
+            "y": 30.12
+          },
+          "uuid": "e9630c08-7b8a-4687-b75a-08b75695a086",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0178 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 20.898,
+        "y": 31.07
+      },
+      "items": [
+        {
+          "description": "Reference field of TP1",
+          "pos": {
+            "x": 20.898,
+            "y": 31.07
+          },
+          "uuid": "5526d098-2770-4200-b4f0-29230de9126a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        },
+        {
+          "description": "Segment of TP1 on F.Silkscreen",
+          "pos": {
+            "x": 20.2,
+            "y": 30.12
+          },
+          "uuid": "69e1740b-15e5-49ea-ad51-87e31120462a",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0178 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 20.898,
+        "y": 31.07
+      },
+      "items": [
+        {
+          "description": "Reference field of TP1",
+          "pos": {
+            "x": 20.898,
+            "y": 31.07
+          },
+          "uuid": "5526d098-2770-4200-b4f0-29230de9126a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        },
+        {
+          "description": "Segment of TP1 on F.Silkscreen",
+          "pos": {
+            "x": 20.2,
+            "y": 32.02
+          },
+          "uuid": "9b59b655-fe67-42cf-9e29-e71681e33aad",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 16.57,
+        "y": 29.62
+      },
+      "items": [
+        {
+          "description": "Reference field of C22",
+          "pos": {
+            "x": 16.57,
+            "y": 29.62
+          },
+          "uuid": "a37f4b75-8712-4c0d-8b59-c5d53f07fd28",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        },
+        {
+          "description": "Reference field of C21",
+          "pos": {
+            "x": 16.32,
+            "y": 28.7266
+          },
+          "uuid": "a6b11fd2-ab2f-4435-bb34-0c50ee2abebb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 16.677836,
+        "y": 28.82
+      },
+      "items": [
+        {
+          "description": "Segment of C22 on F.Silkscreen",
+          "pos": {
+            "x": 16.677836,
+            "y": 28.82
+          },
+          "uuid": "963a4e95-6844-4b4d-bde7-b7fcafc43521",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        },
+        {
+          "description": "Reference field of C21",
+          "pos": {
+            "x": 16.32,
+            "y": 28.7266
+          },
+          "uuid": "a6b11fd2-ab2f-4435-bb34-0c50ee2abebb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 16.677836,
+        "y": 28.1
+      },
+      "items": [
+        {
+          "description": "Segment of C22 on F.Silkscreen",
+          "pos": {
+            "x": 16.677836,
+            "y": 28.1
+          },
+          "uuid": "51ee871d-06ee-40cf-8ee5-980dec01b1c9",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        },
+        {
+          "description": "Reference field of C21",
+          "pos": {
+            "x": 16.32,
+            "y": 28.7266
+          },
+          "uuid": "a6b11fd2-ab2f-4435-bb34-0c50ee2abebb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0368 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 16.212164,
+        "y": 30.2466
+      },
+      "items": [
+        {
+          "description": "Segment of C21 on F.Silkscreen",
+          "pos": {
+            "x": 16.212164,
+            "y": 30.2466
+          },
+          "uuid": "94978e68-6b1e-41a3-873b-88c554fe674d",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        },
+        {
+          "description": "Reference field of C22",
+          "pos": {
+            "x": 16.57,
+            "y": 29.62
+          },
+          "uuid": "a37f4b75-8712-4c0d-8b59-c5d53f07fd28",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 7.32,
+        "y": 39.37
+      },
+      "items": [
+        {
+          "description": "Reference field of C31",
+          "pos": {
+            "x": 7.32,
+            "y": 39.37
+          },
+          "uuid": "1ca15219-8067-41b6-b94d-5c1e5bbcb001",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C31",
+            "uuid": "3008e6fd-2805-4977-a414-d326d2f3bc14"
+          }
+        },
+        {
+          "description": "Segment of R16 on F.Silkscreen",
+          "pos": {
+            "x": 7.473641,
+            "y": 39.09
+          },
+          "uuid": "58a2fce0-605c-497c-94cd-6aa5c39767a1",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R16",
+            "uuid": "7f2a6170-7d8e-465c-a3db-ed674235f9c2"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0269 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 7.32,
+        "y": 39.37
+      },
+      "items": [
+        {
+          "description": "Reference field of C31",
+          "pos": {
+            "x": 7.32,
+            "y": 39.37
+          },
+          "uuid": "1ca15219-8067-41b6-b94d-5c1e5bbcb001",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C31",
+            "uuid": "3008e6fd-2805-4977-a414-d326d2f3bc14"
+          }
+        },
+        {
+          "description": "Segment of R16 on F.Silkscreen",
+          "pos": {
+            "x": 7.473641,
+            "y": 39.85
+          },
+          "uuid": "2071b589-e26d-42cc-be64-dade0ef9424d",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R16",
+            "uuid": "7f2a6170-7d8e-465c-a3db-ed674235f9c2"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 13.32,
+        "y": 30.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of R18",
+          "pos": {
+            "x": 13.32,
+            "y": 30.2266
+          },
+          "uuid": "3b6aa317-c6da-47d4-95b2-d0db69338762",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R18",
+            "uuid": "9b727468-475c-4021-924c-232786e3d371"
+          }
+        },
+        {
+          "description": "Segment of U4 on F.Silkscreen",
+          "pos": {
+            "x": 11.99,
+            "y": 29.1916
+          },
+          "uuid": "92e61f53-2844-434f-aad2-729e8d710f1c",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.57,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R11",
+          "pos": {
+            "x": 29.57,
+            "y": 39.4766
+          },
+          "uuid": "301e9fa6-6ce4-4e8b-b484-c370f0e04497",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R11",
+            "uuid": "9011f689-f088-4453-8f56-d8c062cb5983"
+          }
+        },
+        {
+          "description": "Reference field of R17",
+          "pos": {
+            "x": 27.32,
+            "y": 39.4766
+          },
+          "uuid": "f0c0b9c2-726e-4cf2-bc8b-9f1ca1f20f17",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R17",
+            "uuid": "58cdb368-ac09-4cdb-a76a-03ac80308c32"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0200 mm)",
+      "rule": "silk_overlap",
+      "pos": {
+        "x": 29.57,
+        "y": 22.148
+      },
+      "items": [
+        {
+          "description": "Reference field of TP2",
+          "pos": {
+            "x": 29.57,
+            "y": 22.148
+          },
+          "uuid": "2a6cac46-0879-4b09-b504-79bb5a1e49b8",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        },
+        {
+          "description": "Segment of TP2 on F.Silkscreen",
+          "pos": {
+            "x": 30.52,
+            "y": 21.45
+          },
+          "uuid": "90f055b1-dd17-4612-bb35-b67f924c3227",
+          "ownership_status": "resolved",
+          "item_kind": "fp_line",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.48,
+        "y": 21.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of U2",
+          "pos": {
+            "x": 29.48,
+            "y": 21.4766
+          },
+          "uuid": "66219d3e-39e3-43f2-be23-ce29048f5d16",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        },
+        {
+          "description": "Pad 1 [/SWCLK] of TP2 on F.Cu",
+          "pos": {
+            "x": 29.57,
+            "y": 20.5
+          },
+          "uuid": "8254e9ba-6b0f-49a2-895d-f61f3e696522",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 20.66
+      },
+      "items": [
+        {
+          "description": "Reference field of C15",
+          "pos": {
+            "x": 26.48,
+            "y": 20.66
+          },
+          "uuid": "8d33e6e3-b4f3-4e59-b012-dd688ccdd07d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C15",
+            "uuid": "8c11d8df-6b7d-4b80-8950-8c0aca917511"
+          }
+        },
+        {
+          "description": "Pad 1 [VCAP] of C14 on F.Cu",
+          "pos": {
+            "x": 27.255,
+            "y": 20.98
+          },
+          "uuid": "4eeb5b33-bc12-411c-946c-4da50aaab7c6",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 32.82,
+        "y": 6.62
+      },
+      "items": [
+        {
+          "description": "Reference field of C35",
+          "pos": {
+            "x": 32.82,
+            "y": 6.62
+          },
+          "uuid": "ef2bf8ae-bb46-48a8-a26a-b32732f602a7",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C35",
+            "uuid": "09885658-daea-45d6-842a-952feb8ab136"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of C34 on F.Cu",
+          "pos": {
+            "x": 32.34,
+            "y": 6.71
+          },
+          "uuid": "7aa3ce9b-8862-4763-b3e1-acc35fd780ac",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C34",
+            "uuid": "1b0d3d2a-bc5b-480b-b22f-1e50d61377f7"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 32.82,
+        "y": 6.62
+      },
+      "items": [
+        {
+          "description": "Reference field of C35",
+          "pos": {
+            "x": 32.82,
+            "y": 6.62
+          },
+          "uuid": "ef2bf8ae-bb46-48a8-a26a-b32732f602a7",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C35",
+            "uuid": "09885658-daea-45d6-842a-952feb8ab136"
+          }
+        },
+        {
+          "description": "Pad 1 [SD_VDD] of C34 on F.Cu",
+          "pos": {
+            "x": 33.3,
+            "y": 6.71
+          },
+          "uuid": "ce9c7528-6e6e-4edc-a130-90e6a1337685",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C34",
+            "uuid": "1b0d3d2a-bc5b-480b-b22f-1e50d61377f7"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 32.43,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R5",
+          "pos": {
+            "x": 32.43,
+            "y": 22.39
+          },
+          "uuid": "cbfee19d-9450-4fa0-a844-335bdaad1118",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R5",
+            "uuid": "387df3dc-a01c-4ead-a89c-24639ba51c8a"
+          }
+        },
+        {
+          "description": "Pad 82 [unconnected-(U2-PD1-Pad82)] of U2 on F.Cu",
+          "pos": {
+            "x": 32.48,
+            "y": 23.2316
+          },
+          "uuid": "ee53a176-f79f-4fb1-b701-619bed300867",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 32.43,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R5",
+          "pos": {
+            "x": 32.43,
+            "y": 22.39
+          },
+          "uuid": "cbfee19d-9450-4fa0-a844-335bdaad1118",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R5",
+            "uuid": "387df3dc-a01c-4ead-a89c-24639ba51c8a"
+          }
+        },
+        {
+          "description": "Pad 83 [/SD_CMD] of U2 on F.Cu",
+          "pos": {
+            "x": 31.98,
+            "y": 23.2316
+          },
+          "uuid": "81a05bf1-1b0b-4867-9f93-f4ba84882ee4",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 32.43,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R5",
+          "pos": {
+            "x": 32.43,
+            "y": 22.39
+          },
+          "uuid": "cbfee19d-9450-4fa0-a844-335bdaad1118",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R5",
+            "uuid": "387df3dc-a01c-4ead-a89c-24639ba51c8a"
+          }
+        },
+        {
+          "description": "Pad 84 [unconnected-(U2-PD3-Pad84)] of U2 on F.Cu",
+          "pos": {
+            "x": 31.48,
+            "y": 23.2316
+          },
+          "uuid": "cd29251a-e3ee-430e-903b-c45949caaf24",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 32.43,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R5",
+          "pos": {
+            "x": 32.43,
+            "y": 22.39
+          },
+          "uuid": "cbfee19d-9450-4fa0-a844-335bdaad1118",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R5",
+            "uuid": "387df3dc-a01c-4ead-a89c-24639ba51c8a"
+          }
+        },
+        {
+          "description": "Pad 81 [unconnected-(U2-PD0-Pad81)] of U2 on F.Cu",
+          "pos": {
+            "x": 32.98,
+            "y": 23.2316
+          },
+          "uuid": "b383abd2-c745-4e6a-814c-93c6c9af4991",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 12.4766,
+        "y": 27.57
+      },
+      "items": [
+        {
+          "description": "Reference field of R12",
+          "pos": {
+            "x": 12.4766,
+            "y": 27.57
+          },
+          "uuid": "28e65b9e-7333-44de-bafe-7c39433c4009",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R12",
+            "uuid": "5f13a862-32de-4612-a15b-7fcf203d69c3"
+          }
+        },
+        {
+          "description": "Pad 14 [/REF_CLK] of U4 on F.Cu",
+          "pos": {
+            "x": 11.8175,
+            "y": 28.3066
+          },
+          "uuid": "5ffd9ccb-7fe5-4b87-af70-c077535d0de1",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 10.07,
+        "y": 25.14
+      },
+      "items": [
+        {
+          "description": "Reference field of R10",
+          "pos": {
+            "x": 10.07,
+            "y": 25.14
+          },
+          "uuid": "b17c437f-6c47-4de3-a116-0e634a15a399",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Pad 23 [/RD_P] of U4 on F.Cu",
+          "pos": {
+            "x": 9.13,
+            "y": 25.6191
+          },
+          "uuid": "db3f6d89-f1bd-4932-bca5-685785bde029",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 12.4766,
+        "y": 27.57
+      },
+      "items": [
+        {
+          "description": "Reference field of R12",
+          "pos": {
+            "x": 12.4766,
+            "y": 27.57
+          },
+          "uuid": "28e65b9e-7333-44de-bafe-7c39433c4009",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R12",
+            "uuid": "5f13a862-32de-4612-a15b-7fcf203d69c3"
+          }
+        },
+        {
+          "description": "Pad 13 [/MDC] of U4 on F.Cu",
+          "pos": {
+            "x": 11.8175,
+            "y": 28.8066
+          },
+          "uuid": "fe4488cf-9286-472c-a28b-c2e17f94e424",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 12.4766,
+        "y": 27.57
+      },
+      "items": [
+        {
+          "description": "Reference field of R12",
+          "pos": {
+            "x": 12.4766,
+            "y": 27.57
+          },
+          "uuid": "28e65b9e-7333-44de-bafe-7c39433c4009",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R12",
+            "uuid": "5f13a862-32de-4612-a15b-7fcf203d69c3"
+          }
+        },
+        {
+          "description": "Pad 15 [/PHY_RST] of U4 on F.Cu",
+          "pos": {
+            "x": 11.8175,
+            "y": 27.8066
+          },
+          "uuid": "924cbb15-ad2f-479e-9b5c-1fb221ca1ff1",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 12.4766,
+        "y": 27.57
+      },
+      "items": [
+        {
+          "description": "Reference field of R12",
+          "pos": {
+            "x": 12.4766,
+            "y": 27.57
+          },
+          "uuid": "28e65b9e-7333-44de-bafe-7c39433c4009",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R12",
+            "uuid": "5f13a862-32de-4612-a15b-7fcf203d69c3"
+          }
+        },
+        {
+          "description": "Pad 17 [/TXD0_M] of U4 on F.Cu",
+          "pos": {
+            "x": 11.8175,
+            "y": 26.8066
+          },
+          "uuid": "7646279d-1cfd-4fc7-adae-ead18a66b468",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 12.4766,
+        "y": 27.57
+      },
+      "items": [
+        {
+          "description": "Reference field of R12",
+          "pos": {
+            "x": 12.4766,
+            "y": 27.57
+          },
+          "uuid": "28e65b9e-7333-44de-bafe-7c39433c4009",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R12",
+            "uuid": "5f13a862-32de-4612-a15b-7fcf203d69c3"
+          }
+        },
+        {
+          "description": "Pad 18 [/TXD1_M] of U4 on F.Cu",
+          "pos": {
+            "x": 11.8175,
+            "y": 26.3066
+          },
+          "uuid": "c4897e71-989a-4719-adda-58f1199f04da",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 9.88,
+        "y": 24.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of U4",
+          "pos": {
+            "x": 9.88,
+            "y": 24.2266
+          },
+          "uuid": "98bb7e9b-fd51-4be1-b604-d4d9d3b1ea01",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        },
+        {
+          "description": "Pad 2 [/RXER] of R10 on F.Cu",
+          "pos": {
+            "x": 9.56,
+            "y": 23.97
+          },
+          "uuid": "533d52b5-72bb-44d5-9494-8f9aed1842f9",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 9.88,
+        "y": 24.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of U4",
+          "pos": {
+            "x": 9.88,
+            "y": 24.2266
+          },
+          "uuid": "98bb7e9b-fd51-4be1-b604-d4d9d3b1ea01",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        },
+        {
+          "description": "Pad 1 [/RXER_M] of R10 on F.Cu",
+          "pos": {
+            "x": 10.58,
+            "y": 23.97
+          },
+          "uuid": "e60eed59-9250-413a-90d4-b44f454ba9dc",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 10.07,
+        "y": 25.14
+      },
+      "items": [
+        {
+          "description": "Reference field of R10",
+          "pos": {
+            "x": 10.07,
+            "y": 25.14
+          },
+          "uuid": "b17c437f-6c47-4de3-a116-0e634a15a399",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Pad 21 [/TD_P] of U4 on F.Cu",
+          "pos": {
+            "x": 10.13,
+            "y": 25.6191
+          },
+          "uuid": "be84afff-e045-48d4-83ae-b71b211c0873",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 10.07,
+        "y": 25.14
+      },
+      "items": [
+        {
+          "description": "Reference field of R10",
+          "pos": {
+            "x": 10.07,
+            "y": 25.14
+          },
+          "uuid": "b17c437f-6c47-4de3-a116-0e634a15a399",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Pad 22 [/RD_N] of U4 on F.Cu",
+          "pos": {
+            "x": 9.63,
+            "y": 25.6191
+          },
+          "uuid": "b038cb2e-8deb-44fa-8640-45604be1f77a",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 10.07,
+        "y": 25.14
+      },
+      "items": [
+        {
+          "description": "Reference field of R10",
+          "pos": {
+            "x": 10.07,
+            "y": 25.14
+          },
+          "uuid": "b17c437f-6c47-4de3-a116-0e634a15a399",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Pad 19 [3V3A_PHY] of U4 on F.Cu",
+          "pos": {
+            "x": 11.13,
+            "y": 25.6191
+          },
+          "uuid": "88ed4020-20b5-4db7-a3a3-0561756cc0c2",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 10.07,
+        "y": 25.14
+      },
+      "items": [
+        {
+          "description": "Reference field of R10",
+          "pos": {
+            "x": 10.07,
+            "y": 25.14
+          },
+          "uuid": "b17c437f-6c47-4de3-a116-0e634a15a399",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R10",
+            "uuid": "67516e1b-2cd6-4305-8bdc-5875fea19931"
+          }
+        },
+        {
+          "description": "Pad 20 [/TD_N] of U4 on F.Cu",
+          "pos": {
+            "x": 10.63,
+            "y": 25.6191
+          },
+          "uuid": "a3758828-8e1e-47a7-9e0e-29465dcd22d7",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U4",
+            "uuid": "0ceceb51-3438-4b8a-88d6-e9347eb1d4c0"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 18.7266,
+        "y": 25.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C29",
+          "pos": {
+            "x": 18.7266,
+            "y": 25.32
+          },
+          "uuid": "5702383a-a0dd-4ddc-ac40-6f08deef67c0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C29",
+            "uuid": "5e061afc-fad1-4ce9-9e13-0b61ab2edf96"
+          }
+        },
+        {
+          "description": "Pad 4 [GND] of X2 on F.Cu",
+          "pos": {
+            "x": 18.1,
+            "y": 24.25
+          },
+          "uuid": "2940455e-8480-4e31-9253-482f142165cf",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X2",
+            "uuid": "eb6779b7-019f-4428-93ed-6ec8f2e23089"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 18.7266,
+        "y": 25.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C29",
+          "pos": {
+            "x": 18.7266,
+            "y": 25.32
+          },
+          "uuid": "5702383a-a0dd-4ddc-ac40-6f08deef67c0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C29",
+            "uuid": "5e061afc-fad1-4ce9-9e13-0b61ab2edf96"
+          }
+        },
+        {
+          "description": "Pad 3 [/X2_MCU_X2] of X2 on F.Cu",
+          "pos": {
+            "x": 18.1,
+            "y": 26.45
+          },
+          "uuid": "46e60797-1099-4640-8271-2a5ed7130d99",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X2",
+            "uuid": "eb6779b7-019f-4428-93ed-6ec8f2e23089"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 20.66
+      },
+      "items": [
+        {
+          "description": "Reference field of C15",
+          "pos": {
+            "x": 26.48,
+            "y": 20.66
+          },
+          "uuid": "8d33e6e3-b4f3-4e59-b012-dd688ccdd07d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C15",
+            "uuid": "8c11d8df-6b7d-4b80-8950-8c0aca917511"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of C14 on F.Cu",
+          "pos": {
+            "x": 25.705,
+            "y": 20.98
+          },
+          "uuid": "fc462f1c-5e29-4a57-9ec8-772025772cca",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 47.7266,
+        "y": 29.93
+      },
+      "items": [
+        {
+          "description": "Reference field of R1",
+          "pos": {
+            "x": 47.7266,
+            "y": 29.93
+          },
+          "uuid": "4b7d7bea-f980-4482-8022-ebd727e71afc",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "1a43831e-1410-484b-8c32-b72f406345fb"
+          }
+        },
+        {
+          "description": "Pad B6 [/USB_DP_C] of J1 on F.Cu",
+          "pos": {
+            "x": 46.675,
+            "y": 30.82
+          },
+          "uuid": "93ab33e9-9102-4db7-b6e6-7a722a378238",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 47.7266,
+        "y": 29.93
+      },
+      "items": [
+        {
+          "description": "Reference field of R1",
+          "pos": {
+            "x": 47.7266,
+            "y": 29.93
+          },
+          "uuid": "4b7d7bea-f980-4482-8022-ebd727e71afc",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "1a43831e-1410-484b-8c32-b72f406345fb"
+          }
+        },
+        {
+          "description": "Pad A7 [/USB_DM_C] of J1 on F.Cu",
+          "pos": {
+            "x": 46.675,
+            "y": 30.32
+          },
+          "uuid": "d6278cd0-9c6a-4132-b558-b17f889cb757",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 47.7266,
+        "y": 29.93
+      },
+      "items": [
+        {
+          "description": "Reference field of R1",
+          "pos": {
+            "x": 47.7266,
+            "y": 29.93
+          },
+          "uuid": "4b7d7bea-f980-4482-8022-ebd727e71afc",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "1a43831e-1410-484b-8c32-b72f406345fb"
+          }
+        },
+        {
+          "description": "Pad B7 [/USB_DM_C] of J1 on F.Cu",
+          "pos": {
+            "x": 46.675,
+            "y": 29.32
+          },
+          "uuid": "762e5a6d-bbf1-404c-89ba-c2f6f12d4c28",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 48.575,
+        "y": 30.07
+      },
+      "items": [
+        {
+          "description": "Reference field of J1",
+          "pos": {
+            "x": 48.575,
+            "y": 30.07
+          },
+          "uuid": "572700c1-0c17-4b76-827b-d7cfcfb4b273",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of R1 on F.Cu",
+          "pos": {
+            "x": 48.8966,
+            "y": 29.42
+          },
+          "uuid": "20641280-cdf4-4cda-9372-513102b0a59a",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "1a43831e-1410-484b-8c32-b72f406345fb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 48.575,
+        "y": 30.07
+      },
+      "items": [
+        {
+          "description": "Reference field of J1",
+          "pos": {
+            "x": 48.575,
+            "y": 30.07
+          },
+          "uuid": "572700c1-0c17-4b76-827b-d7cfcfb4b273",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        },
+        {
+          "description": "Pad 1 [/CC1] of R1 on F.Cu",
+          "pos": {
+            "x": 48.8966,
+            "y": 30.44
+          },
+          "uuid": "5c318303-2f6e-47f7-8abf-7b5126c6a33f",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "1a43831e-1410-484b-8c32-b72f406345fb"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 42.93,
+        "y": 35.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of R2",
+          "pos": {
+            "x": 42.93,
+            "y": 35.2266
+          },
+          "uuid": "04d9be1a-4b1b-4fe6-b702-48f0096a4104",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R2",
+            "uuid": "54f39f10-bdf5-43c0-b00c-81204a02abbf"
+          }
+        },
+        {
+          "description": "PTH pad SH [GND] of J1",
+          "pos": {
+            "x": 41.855,
+            "y": 34.39
+          },
+          "uuid": "46cfc7a9-a472-4d11-a30b-083d7be1186d",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "b60802fa-b879-4873-b24d-0afc3f46f348"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 3.57,
+        "y": 24.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of C26",
+          "pos": {
+            "x": 3.57,
+            "y": 24.2266
+          },
+          "uuid": "f1f19b33-aac7-47b5-9e63-03dc7c322191",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C26",
+            "uuid": "a8cc7957-685b-445a-8152-3721730341fb"
+          }
+        },
+        {
+          "description": "Pad 2 [3V3A_PHY] of R14 on F.Cu",
+          "pos": {
+            "x": 4.08,
+            "y": 23.8966
+          },
+          "uuid": "c50e81ea-41c3-4323-9aff-6eff5db44d40",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R14",
+            "uuid": "162b1e6e-4e39-45eb-89e5-d265739d0821"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 3.37,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C27",
+          "pos": {
+            "x": 3.37,
+            "y": 28.32
+          },
+          "uuid": "53fc5403-5fd4-4e6d-b46c-4d9dca48230b",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C27",
+            "uuid": "929de7a8-42e9-4f31-8003-c4db75dc7bff"
+          }
+        },
+        {
+          "description": "Pad 4 [GND] of X1 on F.Cu",
+          "pos": {
+            "x": 4.0766,
+            "y": 29.45
+          },
+          "uuid": "4c4ee572-afaf-42bc-8865-e3ece7fc7e62",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X1",
+            "uuid": "b9d13d84-3d41-4f0c-89ff-7760785dc013"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 2.4766,
+        "y": 28.35
+      },
+      "items": [
+        {
+          "description": "Reference field of X1",
+          "pos": {
+            "x": 2.4766,
+            "y": 28.35
+          },
+          "uuid": "70415401-3707-437f-9b99-b2d67e2391bb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X1",
+            "uuid": "b9d13d84-3d41-4f0c-89ff-7760785dc013"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of C27 on F.Cu",
+          "pos": {
+            "x": 2.21,
+            "y": 28.8
+          },
+          "uuid": "a640d70c-1290-42b8-9a57-eb93296524c2",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C27",
+            "uuid": "929de7a8-42e9-4f31-8003-c4db75dc7bff"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 3.37,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C27",
+          "pos": {
+            "x": 3.37,
+            "y": 28.32
+          },
+          "uuid": "53fc5403-5fd4-4e6d-b46c-4d9dca48230b",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C27",
+            "uuid": "929de7a8-42e9-4f31-8003-c4db75dc7bff"
+          }
+        },
+        {
+          "description": "Pad 3 [/X1_PHY_X2] of X1 on F.Cu",
+          "pos": {
+            "x": 4.0766,
+            "y": 27.25
+          },
+          "uuid": "72de163f-f9f2-46b7-8e97-2557c6bc3852",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X1",
+            "uuid": "b9d13d84-3d41-4f0c-89ff-7760785dc013"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 2.4766,
+        "y": 28.35
+      },
+      "items": [
+        {
+          "description": "Reference field of X1",
+          "pos": {
+            "x": 2.4766,
+            "y": 28.35
+          },
+          "uuid": "70415401-3707-437f-9b99-b2d67e2391bb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X1",
+            "uuid": "b9d13d84-3d41-4f0c-89ff-7760785dc013"
+          }
+        },
+        {
+          "description": "Pad 1 [/X1_PHY_X1] of C27 on F.Cu",
+          "pos": {
+            "x": 2.21,
+            "y": 27.84
+          },
+          "uuid": "b0baa57c-255d-490c-aa8d-90d019221b7d",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C27",
+            "uuid": "929de7a8-42e9-4f31-8003-c4db75dc7bff"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 3.57,
+        "y": 24.2266
+      },
+      "items": [
+        {
+          "description": "Reference field of C26",
+          "pos": {
+            "x": 3.57,
+            "y": 24.2266
+          },
+          "uuid": "f1f19b33-aac7-47b5-9e63-03dc7c322191",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C26",
+            "uuid": "a8cc7957-685b-445a-8152-3721730341fb"
+          }
+        },
+        {
+          "description": "Pad 1 [/TD_N] of R14 on F.Cu",
+          "pos": {
+            "x": 3.06,
+            "y": 23.8966
+          },
+          "uuid": "a70f030d-3dfb-478f-83dc-544e9dcce009",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R14",
+            "uuid": "162b1e6e-4e39-45eb-89e5-d265739d0821"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 18.12,
+        "y": 34.57
+      },
+      "items": [
+        {
+          "description": "Reference field of C32",
+          "pos": {
+            "x": 18.12,
+            "y": 34.57
+          },
+          "uuid": "7c5aaecb-cb8c-4bbd-88fb-265f1e5b555a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C32",
+            "uuid": "0ab6726c-7238-4ffd-823f-d5748aca7d98"
+          }
+        },
+        {
+          "description": "Pad 1 [VDDA] of C16 on F.Cu",
+          "pos": {
+            "x": 18.21,
+            "y": 34.09
+          },
+          "uuid": "97a457a9-b7ae-4219-9246-b6923307f932",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C16",
+            "uuid": "ae7c2822-e449-4dc4-8652-0079a85ae60e"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 18.12,
+        "y": 34.57
+      },
+      "items": [
+        {
+          "description": "Reference field of C32",
+          "pos": {
+            "x": 18.12,
+            "y": 34.57
+          },
+          "uuid": "7c5aaecb-cb8c-4bbd-88fb-265f1e5b555a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C32",
+            "uuid": "0ab6726c-7238-4ffd-823f-d5748aca7d98"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of C16 on F.Cu",
+          "pos": {
+            "x": 18.21,
+            "y": 35.05
+          },
+          "uuid": "0620e1f1-8522-400a-8f27-a273198e2191",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C16",
+            "uuid": "ae7c2822-e449-4dc4-8652-0079a85ae60e"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 21.16,
+        "y": 34.48
+      },
+      "items": [
+        {
+          "description": "Reference field of FB2",
+          "pos": {
+            "x": 21.16,
+            "y": 34.48
+          },
+          "uuid": "40e30996-3fd1-4117-96f0-9d3d5bf31d62",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        },
+        {
+          "description": "Pad 20 [VDDA] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 34.4066
+          },
+          "uuid": "eebd721e-2b70-40f2-a503-96064bdee6db",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 21.16,
+        "y": 34.48
+      },
+      "items": [
+        {
+          "description": "Reference field of FB2",
+          "pos": {
+            "x": 21.16,
+            "y": 34.48
+          },
+          "uuid": "40e30996-3fd1-4117-96f0-9d3d5bf31d62",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        },
+        {
+          "description": "Pad 21 [VDDA] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 34.9066
+          },
+          "uuid": "e1535eec-8da3-4018-9646-0ab75630d807",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 21.16,
+        "y": 34.48
+      },
+      "items": [
+        {
+          "description": "Reference field of FB2",
+          "pos": {
+            "x": 21.16,
+            "y": 34.48
+          },
+          "uuid": "40e30996-3fd1-4117-96f0-9d3d5bf31d62",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        },
+        {
+          "description": "Pad 18 [/PC3] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 33.4066
+          },
+          "uuid": "92d13b7c-2e6e-4e99-a382-cb04063913d7",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 21.16,
+        "y": 34.48
+      },
+      "items": [
+        {
+          "description": "Reference field of FB2",
+          "pos": {
+            "x": 21.16,
+            "y": 34.48
+          },
+          "uuid": "40e30996-3fd1-4117-96f0-9d3d5bf31d62",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        },
+        {
+          "description": "Pad 19 [GND] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 33.9066
+          },
+          "uuid": "42330896-c463-475d-92a6-effd59d66c83",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.898,
+        "y": 31.07
+      },
+      "items": [
+        {
+          "description": "Reference field of TP1",
+          "pos": {
+            "x": 20.898,
+            "y": 31.07
+          },
+          "uuid": "5526d098-2770-4200-b4f0-29230de9126a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        },
+        {
+          "description": "Pad 11 [3V3] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 29.9066
+          },
+          "uuid": "f9bcf266-1de3-4ca3-bda7-214dddb79625",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.898,
+        "y": 31.07
+      },
+      "items": [
+        {
+          "description": "Reference field of TP1",
+          "pos": {
+            "x": 20.898,
+            "y": 31.07
+          },
+          "uuid": "5526d098-2770-4200-b4f0-29230de9126a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        },
+        {
+          "description": "Pad 12 [/X2_MCU_X1] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 30.4066
+          },
+          "uuid": "b477a8a3-adcf-40d9-aee6-9cbeac85b1ef",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.898,
+        "y": 31.07
+      },
+      "items": [
+        {
+          "description": "Reference field of TP1",
+          "pos": {
+            "x": 20.898,
+            "y": 31.07
+          },
+          "uuid": "5526d098-2770-4200-b4f0-29230de9126a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        },
+        {
+          "description": "Pad 15 [/PC0] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 31.9066
+          },
+          "uuid": "4af41d8a-195b-4be8-a2f8-e83e790c6019",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.898,
+        "y": 31.07
+      },
+      "items": [
+        {
+          "description": "Reference field of TP1",
+          "pos": {
+            "x": 20.898,
+            "y": 31.07
+          },
+          "uuid": "5526d098-2770-4200-b4f0-29230de9126a",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP1",
+            "uuid": "b742f858-2ab4-4cb6-8e8a-87eb412c0164"
+          }
+        },
+        {
+          "description": "Pad 14 [/NRST] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 31.4066
+          },
+          "uuid": "b3274f39-289c-464c-ae7d-979503f11f21",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 16.32,
+        "y": 28.7266
+      },
+      "items": [
+        {
+          "description": "Reference field of C21",
+          "pos": {
+            "x": 16.32,
+            "y": 28.7266
+          },
+          "uuid": "a6b11fd2-ab2f-4435-bb34-0c50ee2abebb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of C22 on F.Cu",
+          "pos": {
+            "x": 16.09,
+            "y": 28.46
+          },
+          "uuid": "52c79cd6-5605-4d23-a869-a8f6ec061a82",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 16.32,
+        "y": 28.7266
+      },
+      "items": [
+        {
+          "description": "Reference field of C21",
+          "pos": {
+            "x": 16.32,
+            "y": 28.7266
+          },
+          "uuid": "a6b11fd2-ab2f-4435-bb34-0c50ee2abebb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        },
+        {
+          "description": "Pad 1 [PHY_VDDCR] of C22 on F.Cu",
+          "pos": {
+            "x": 17.05,
+            "y": 28.46
+          },
+          "uuid": "e13a247e-8fcd-41da-81c8-98dfb1f12c73",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 16.57,
+        "y": 29.62
+      },
+      "items": [
+        {
+          "description": "Reference field of C22",
+          "pos": {
+            "x": 16.57,
+            "y": 29.62
+          },
+          "uuid": "a37f4b75-8712-4c0d-8b59-c5d53f07fd28",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        },
+        {
+          "description": "Pad 1 [PHY_VDDCR] of C21 on F.Cu",
+          "pos": {
+            "x": 15.84,
+            "y": 29.8866
+          },
+          "uuid": "1d4051ad-c391-4d41-8a9e-f91abf142164",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 21.16,
+        "y": 34.48
+      },
+      "items": [
+        {
+          "description": "Reference field of FB2",
+          "pos": {
+            "x": 21.16,
+            "y": 34.48
+          },
+          "uuid": "40e30996-3fd1-4117-96f0-9d3d5bf31d62",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        },
+        {
+          "description": "Pad 22 [/PA0] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 35.4066
+          },
+          "uuid": "f59e67ee-7047-4bfc-b358-e976a6432050",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 19.37,
+        "y": 34.57
+      },
+      "items": [
+        {
+          "description": "Reference field of C16",
+          "pos": {
+            "x": 19.37,
+            "y": 34.57
+          },
+          "uuid": "0969d784-2a74-4b4e-8ddb-cfb257560554",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C16",
+            "uuid": "ae7c2822-e449-4dc4-8652-0079a85ae60e"
+          }
+        },
+        {
+          "description": "Pad 1 [3V3] of FB2 on F.Cu",
+          "pos": {
+            "x": 19.73,
+            "y": 33.6925
+          },
+          "uuid": "31fb9a7d-cdb4-4e7e-9b12-5ed80679bcc0",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 19.37,
+        "y": 34.57
+      },
+      "items": [
+        {
+          "description": "Reference field of C16",
+          "pos": {
+            "x": 19.37,
+            "y": 34.57
+          },
+          "uuid": "0969d784-2a74-4b4e-8ddb-cfb257560554",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C16",
+            "uuid": "ae7c2822-e449-4dc4-8652-0079a85ae60e"
+          }
+        },
+        {
+          "description": "Pad 2 [VDDA] of FB2 on F.Cu",
+          "pos": {
+            "x": 19.73,
+            "y": 35.2675
+          },
+          "uuid": "362b1665-34f0-42a1-a3d7-fa908d8ef36c",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "FB2",
+            "uuid": "6809389c-cca7-4aac-b53e-0444904e4e8b"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 16.57,
+        "y": 29.62
+      },
+      "items": [
+        {
+          "description": "Reference field of C22",
+          "pos": {
+            "x": 16.57,
+            "y": 29.62
+          },
+          "uuid": "a37f4b75-8712-4c0d-8b59-c5d53f07fd28",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C22",
+            "uuid": "789506a8-d8bc-459c-8db5-53d5ffb1ddc1"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of C21 on F.Cu",
+          "pos": {
+            "x": 16.8,
+            "y": 29.8866
+          },
+          "uuid": "9789cf2e-e2dd-4410-84bb-407ffb2a429e",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C21",
+            "uuid": "a3ac04a4-5a6b-47c4-bc3d-65f3201b331f"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 7.32,
+        "y": 39.37
+      },
+      "items": [
+        {
+          "description": "Reference field of C31",
+          "pos": {
+            "x": 7.32,
+            "y": 39.37
+          },
+          "uuid": "1ca15219-8067-41b6-b94d-5c1e5bbcb001",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C31",
+            "uuid": "3008e6fd-2805-4977-a414-d326d2f3bc14"
+          }
+        },
+        {
+          "description": "Pad 2 [3V3] of R16 on F.Cu",
+          "pos": {
+            "x": 6.81,
+            "y": 39.47
+          },
+          "uuid": "59c6a906-7a0d-4603-b0dd-231c5992e575",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R16",
+            "uuid": "7f2a6170-7d8e-465c-a3db-ed674235f9c2"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 7.32,
+        "y": 39.37
+      },
+      "items": [
+        {
+          "description": "Reference field of C31",
+          "pos": {
+            "x": 7.32,
+            "y": 39.37
+          },
+          "uuid": "1ca15219-8067-41b6-b94d-5c1e5bbcb001",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C31",
+            "uuid": "3008e6fd-2805-4977-a414-d326d2f3bc14"
+          }
+        },
+        {
+          "description": "Pad 1 [/NRST] of R16 on F.Cu",
+          "pos": {
+            "x": 7.83,
+            "y": 39.47
+          },
+          "uuid": "c00147c9-1acc-4c79-82fa-ca541eca8be6",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R16",
+            "uuid": "7f2a6170-7d8e-465c-a3db-ed674235f9c2"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 24.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R6",
+          "pos": {
+            "x": 24.93,
+            "y": 39.4766
+          },
+          "uuid": "c221a93f-13af-4edb-b9e3-86a09128423d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R6",
+            "uuid": "3bf81fb4-2c5c-4d67-95da-f92ec923a70e"
+          }
+        },
+        {
+          "description": "Pad 28 [/PA4] of U2 on F.Cu",
+          "pos": {
+            "x": 24.48,
+            "y": 38.5816
+          },
+          "uuid": "ef13cc7a-4ea3-4636-a0ba-6169c003961f",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 24.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R6",
+          "pos": {
+            "x": 24.93,
+            "y": 39.4766
+          },
+          "uuid": "c221a93f-13af-4edb-b9e3-86a09128423d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R6",
+            "uuid": "3bf81fb4-2c5c-4d67-95da-f92ec923a70e"
+          }
+        },
+        {
+          "description": "Pad 29 [/PA5] of U2 on F.Cu",
+          "pos": {
+            "x": 24.98,
+            "y": 38.5816
+          },
+          "uuid": "936372d8-8af7-4ae0-8ef3-a4ffb7edc55a",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 24.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R6",
+          "pos": {
+            "x": 24.93,
+            "y": 39.4766
+          },
+          "uuid": "c221a93f-13af-4edb-b9e3-86a09128423d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R6",
+            "uuid": "3bf81fb4-2c5c-4d67-95da-f92ec923a70e"
+          }
+        },
+        {
+          "description": "Pad 27 [3V3] of U2 on F.Cu",
+          "pos": {
+            "x": 23.98,
+            "y": 38.5816
+          },
+          "uuid": "59cf5395-27e4-487f-a91a-066f735c1213",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 24.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R6",
+          "pos": {
+            "x": 24.93,
+            "y": 39.4766
+          },
+          "uuid": "c221a93f-13af-4edb-b9e3-86a09128423d",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R6",
+            "uuid": "3bf81fb4-2c5c-4d67-95da-f92ec923a70e"
+          }
+        },
+        {
+          "description": "Pad 30 [/PA6] of U2 on F.Cu",
+          "pos": {
+            "x": 25.48,
+            "y": 38.5816
+          },
+          "uuid": "937e924e-2b7d-4d50-a228-828aea921942",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 27.32,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R17",
+          "pos": {
+            "x": 27.32,
+            "y": 39.4766
+          },
+          "uuid": "f0c0b9c2-726e-4cf2-bc8b-9f1ca1f20f17",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R17",
+            "uuid": "58cdb368-ac09-4cdb-a76a-03ac80308c32"
+          }
+        },
+        {
+          "description": "Pad 31 [/CRS_DV] of U2 on F.Cu",
+          "pos": {
+            "x": 25.98,
+            "y": 38.5816
+          },
+          "uuid": "5e9c9d61-7cc6-4d80-9d3e-2759e1bc4ee0",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 27.32,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R17",
+          "pos": {
+            "x": 27.32,
+            "y": 39.4766
+          },
+          "uuid": "f0c0b9c2-726e-4cf2-bc8b-9f1ca1f20f17",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R17",
+            "uuid": "58cdb368-ac09-4cdb-a76a-03ac80308c32"
+          }
+        },
+        {
+          "description": "Pad 32 [/RXD0] of U2 on F.Cu",
+          "pos": {
+            "x": 26.48,
+            "y": 38.5816
+          },
+          "uuid": "aceb85ca-79a0-4ff0-9cbc-900485053906",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 27.32,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R17",
+          "pos": {
+            "x": 27.32,
+            "y": 39.4766
+          },
+          "uuid": "f0c0b9c2-726e-4cf2-bc8b-9f1ca1f20f17",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R17",
+            "uuid": "58cdb368-ac09-4cdb-a76a-03ac80308c32"
+          }
+        },
+        {
+          "description": "Pad 33 [/RXD1] of U2 on F.Cu",
+          "pos": {
+            "x": 26.98,
+            "y": 38.5816
+          },
+          "uuid": "30889d21-f6d4-4bc1-85d1-90e46f5a33de",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 27.32,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R17",
+          "pos": {
+            "x": 27.32,
+            "y": 39.4766
+          },
+          "uuid": "f0c0b9c2-726e-4cf2-bc8b-9f1ca1f20f17",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R17",
+            "uuid": "58cdb368-ac09-4cdb-a76a-03ac80308c32"
+          }
+        },
+        {
+          "description": "Pad 34 [/PB0] of U2 on F.Cu",
+          "pos": {
+            "x": 27.48,
+            "y": 38.5816
+          },
+          "uuid": "4d15bdad-c7a9-497f-9460-32bdea9333b4",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 27.32,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R17",
+          "pos": {
+            "x": 27.32,
+            "y": 39.4766
+          },
+          "uuid": "f0c0b9c2-726e-4cf2-bc8b-9f1ca1f20f17",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R17",
+            "uuid": "58cdb368-ac09-4cdb-a76a-03ac80308c32"
+          }
+        },
+        {
+          "description": "Pad 35 [/PB1] of U2 on F.Cu",
+          "pos": {
+            "x": 27.98,
+            "y": 38.5816
+          },
+          "uuid": "a7e2e4fd-667a-4273-a1db-2a0ff0aa6ecc",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 27.32,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R17",
+          "pos": {
+            "x": 27.32,
+            "y": 39.4766
+          },
+          "uuid": "f0c0b9c2-726e-4cf2-bc8b-9f1ca1f20f17",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R17",
+            "uuid": "58cdb368-ac09-4cdb-a76a-03ac80308c32"
+          }
+        },
+        {
+          "description": "Pad 36 [unconnected-(U2-PB2-Pad36)] of U2 on F.Cu",
+          "pos": {
+            "x": 28.48,
+            "y": 38.5816
+          },
+          "uuid": "0dd13a2b-0a55-4beb-a228-2ba3bad0f5cc",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.57,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R11",
+          "pos": {
+            "x": 29.57,
+            "y": 39.4766
+          },
+          "uuid": "301e9fa6-6ce4-4e8b-b484-c370f0e04497",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R11",
+            "uuid": "9011f689-f088-4453-8f56-d8c062cb5983"
+          }
+        },
+        {
+          "description": "Pad 36 [unconnected-(U2-PB2-Pad36)] of U2 on F.Cu",
+          "pos": {
+            "x": 28.48,
+            "y": 38.5816
+          },
+          "uuid": "0dd13a2b-0a55-4beb-a228-2ba3bad0f5cc",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.43,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R7",
+          "pos": {
+            "x": 34.43,
+            "y": 39.4766
+          },
+          "uuid": "9884b67f-0561-4726-ac99-0ded110944e0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R7",
+            "uuid": "fc857365-02b8-4d2f-a518-b3c21f45ae72"
+          }
+        },
+        {
+          "description": "Pad 46 [/RXER] of U2 on F.Cu",
+          "pos": {
+            "x": 33.48,
+            "y": 38.5816
+          },
+          "uuid": "5a1ae5e8-20d4-447e-bfc8-f32558d95b97",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.43,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R7",
+          "pos": {
+            "x": 34.43,
+            "y": 39.4766
+          },
+          "uuid": "9884b67f-0561-4726-ac99-0ded110944e0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R7",
+            "uuid": "fc857365-02b8-4d2f-a518-b3c21f45ae72"
+          }
+        },
+        {
+          "description": "Pad 47 [/TXEN] of U2 on F.Cu",
+          "pos": {
+            "x": 33.98,
+            "y": 38.5816
+          },
+          "uuid": "a650a08a-8543-42f8-a590-464307315acc",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.43,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R7",
+          "pos": {
+            "x": 34.43,
+            "y": 39.4766
+          },
+          "uuid": "9884b67f-0561-4726-ac99-0ded110944e0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R7",
+            "uuid": "fc857365-02b8-4d2f-a518-b3c21f45ae72"
+          }
+        },
+        {
+          "description": "Pad 48 [VCAP] of U2 on F.Cu",
+          "pos": {
+            "x": 34.48,
+            "y": 38.5816
+          },
+          "uuid": "5c1e295f-aeda-4123-b2b9-1286bb867292",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.43,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R7",
+          "pos": {
+            "x": 34.43,
+            "y": 39.4766
+          },
+          "uuid": "9884b67f-0561-4726-ac99-0ded110944e0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R7",
+            "uuid": "fc857365-02b8-4d2f-a518-b3c21f45ae72"
+          }
+        },
+        {
+          "description": "Pad 49 [GND] of U2 on F.Cu",
+          "pos": {
+            "x": 34.98,
+            "y": 38.5816
+          },
+          "uuid": "f0bc73dc-fd4c-4946-af9d-6a2fffecace8",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.43,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R7",
+          "pos": {
+            "x": 34.43,
+            "y": 39.4766
+          },
+          "uuid": "9884b67f-0561-4726-ac99-0ded110944e0",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R7",
+            "uuid": "fc857365-02b8-4d2f-a518-b3c21f45ae72"
+          }
+        },
+        {
+          "description": "Pad 50 [3V3] of U2 on F.Cu",
+          "pos": {
+            "x": 35.48,
+            "y": 38.5816
+          },
+          "uuid": "acbd0c0f-912c-48fa-bb78-ca355aaa4262",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 31.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R4",
+          "pos": {
+            "x": 31.93,
+            "y": 39.4766
+          },
+          "uuid": "c51ab3f2-e318-49ec-9d80-7560fa430ac5",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R4",
+            "uuid": "812f7591-3090-46fd-be22-8eb15d4ec3d2"
+          }
+        },
+        {
+          "description": "Pad 41 [unconnected-(U2-PE11-Pad41)] of U2 on F.Cu",
+          "pos": {
+            "x": 30.98,
+            "y": 38.5816
+          },
+          "uuid": "d735f268-d78e-42a9-8ef9-75ca4ddedddb",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 31.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R4",
+          "pos": {
+            "x": 31.93,
+            "y": 39.4766
+          },
+          "uuid": "c51ab3f2-e318-49ec-9d80-7560fa430ac5",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R4",
+            "uuid": "812f7591-3090-46fd-be22-8eb15d4ec3d2"
+          }
+        },
+        {
+          "description": "Pad 42 [unconnected-(U2-PE12-Pad42)] of U2 on F.Cu",
+          "pos": {
+            "x": 31.48,
+            "y": 38.5816
+          },
+          "uuid": "10363c13-b31f-434d-ab50-202bf3536970",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 31.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R4",
+          "pos": {
+            "x": 31.93,
+            "y": 39.4766
+          },
+          "uuid": "c51ab3f2-e318-49ec-9d80-7560fa430ac5",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R4",
+            "uuid": "812f7591-3090-46fd-be22-8eb15d4ec3d2"
+          }
+        },
+        {
+          "description": "Pad 43 [unconnected-(U2-PE13-Pad43)] of U2 on F.Cu",
+          "pos": {
+            "x": 31.98,
+            "y": 38.5816
+          },
+          "uuid": "e9ab956c-6e40-435a-840d-ba93609e63e7",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 31.93,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R4",
+          "pos": {
+            "x": 31.93,
+            "y": 39.4766
+          },
+          "uuid": "c51ab3f2-e318-49ec-9d80-7560fa430ac5",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R4",
+            "uuid": "812f7591-3090-46fd-be22-8eb15d4ec3d2"
+          }
+        },
+        {
+          "description": "Pad 44 [unconnected-(U2-PE14-Pad44)] of U2 on F.Cu",
+          "pos": {
+            "x": 32.48,
+            "y": 38.5816
+          },
+          "uuid": "16c1be40-636e-401e-96e2-01e2600f446a",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 37.9766,
+        "y": 36.93
+      },
+      "items": [
+        {
+          "description": "Reference field of R9",
+          "pos": {
+            "x": 37.9766,
+            "y": 36.93
+          },
+          "uuid": "b056052f-f305-41f9-be6c-545c1501bdca",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R9",
+            "uuid": "c1bd788b-7411-4900-84fb-2c3f9b9dfbb1"
+          }
+        },
+        {
+          "description": "Pad 51 [/TXD0] of U2 on F.Cu",
+          "pos": {
+            "x": 37.155,
+            "y": 36.9066
+          },
+          "uuid": "bacfb47c-2c8f-45c3-97ef-3db60d1e87f8",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 37.9766,
+        "y": 36.93
+      },
+      "items": [
+        {
+          "description": "Reference field of R9",
+          "pos": {
+            "x": 37.9766,
+            "y": 36.93
+          },
+          "uuid": "b056052f-f305-41f9-be6c-545c1501bdca",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R9",
+            "uuid": "c1bd788b-7411-4900-84fb-2c3f9b9dfbb1"
+          }
+        },
+        {
+          "description": "Pad 52 [/TXD1] of U2 on F.Cu",
+          "pos": {
+            "x": 37.155,
+            "y": 36.4066
+          },
+          "uuid": "ff5c20ce-e55c-4b9b-a593-e1e0a7a3ef85",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.57,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R11",
+          "pos": {
+            "x": 29.57,
+            "y": 39.4766
+          },
+          "uuid": "301e9fa6-6ce4-4e8b-b484-c370f0e04497",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R11",
+            "uuid": "9011f689-f088-4453-8f56-d8c062cb5983"
+          }
+        },
+        {
+          "description": "Pad 37 [unconnected-(U2-PE7-Pad37)] of U2 on F.Cu",
+          "pos": {
+            "x": 28.98,
+            "y": 38.5816
+          },
+          "uuid": "f16bb275-25bd-45eb-b903-9502b7383691",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.57,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R11",
+          "pos": {
+            "x": 29.57,
+            "y": 39.4766
+          },
+          "uuid": "301e9fa6-6ce4-4e8b-b484-c370f0e04497",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R11",
+            "uuid": "9011f689-f088-4453-8f56-d8c062cb5983"
+          }
+        },
+        {
+          "description": "Pad 38 [unconnected-(U2-PE8-Pad38)] of U2 on F.Cu",
+          "pos": {
+            "x": 29.48,
+            "y": 38.5816
+          },
+          "uuid": "9174fe15-439f-4e5f-b639-10230a20ac80",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.57,
+        "y": 39.4766
+      },
+      "items": [
+        {
+          "description": "Reference field of R11",
+          "pos": {
+            "x": 29.57,
+            "y": 39.4766
+          },
+          "uuid": "301e9fa6-6ce4-4e8b-b484-c370f0e04497",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R11",
+            "uuid": "9011f689-f088-4453-8f56-d8c062cb5983"
+          }
+        },
+        {
+          "description": "Pad 40 [unconnected-(U2-PE10-Pad40)] of U2 on F.Cu",
+          "pos": {
+            "x": 30.48,
+            "y": 38.5816
+          },
+          "uuid": "9bcc57d8-8fa5-4e80-bd3f-44739f63f351",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.87,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C30",
+          "pos": {
+            "x": 20.87,
+            "y": 28.32
+          },
+          "uuid": "17f9a98c-16aa-4db1-ae29-251425ee1fbb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C30",
+            "uuid": "6516d673-4675-4b65-b78b-d6fa3a283654"
+          }
+        },
+        {
+          "description": "Pad 5 [unconnected-(U2-PE6-Pad5)] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 26.9066
+          },
+          "uuid": "35cfaba1-0d5b-4803-9cdd-4894b56aa2ec",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.87,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C30",
+          "pos": {
+            "x": 20.87,
+            "y": 28.32
+          },
+          "uuid": "17f9a98c-16aa-4db1-ae29-251425ee1fbb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C30",
+            "uuid": "6516d673-4675-4b65-b78b-d6fa3a283654"
+          }
+        },
+        {
+          "description": "Pad 6 [3V3] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 27.4066
+          },
+          "uuid": "b6507b08-a7b8-40be-8dbf-d7c85888882f",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 19.7,
+        "y": 25.35
+      },
+      "items": [
+        {
+          "description": "Reference field of X2",
+          "pos": {
+            "x": 19.7,
+            "y": 25.35
+          },
+          "uuid": "e5dbe8f8-4e56-431b-89c3-d1be3f53ad93",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X2",
+            "uuid": "eb6779b7-019f-4428-93ed-6ec8f2e23089"
+          }
+        },
+        {
+          "description": "Pad 1 [/X2_MCU_X1] of C29 on F.Cu",
+          "pos": {
+            "x": 19.8866,
+            "y": 25.8
+          },
+          "uuid": "2075d0b5-19a4-46a7-a72d-b531aa1762d9",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C29",
+            "uuid": "5e061afc-fad1-4ce9-9e13-0b61ab2edf96"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 19.7,
+        "y": 25.35
+      },
+      "items": [
+        {
+          "description": "Reference field of X2",
+          "pos": {
+            "x": 19.7,
+            "y": 25.35
+          },
+          "uuid": "e5dbe8f8-4e56-431b-89c3-d1be3f53ad93",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "X2",
+            "uuid": "eb6779b7-019f-4428-93ed-6ec8f2e23089"
+          }
+        },
+        {
+          "description": "Pad 2 [GND] of C29 on F.Cu",
+          "pos": {
+            "x": 19.8866,
+            "y": 24.84
+          },
+          "uuid": "941ea07f-023f-4f00-ae9f-3a40c8b7cd3d",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C29",
+            "uuid": "5e061afc-fad1-4ce9-9e13-0b61ab2edf96"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.87,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C30",
+          "pos": {
+            "x": 20.87,
+            "y": 28.32
+          },
+          "uuid": "17f9a98c-16aa-4db1-ae29-251425ee1fbb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C30",
+            "uuid": "6516d673-4675-4b65-b78b-d6fa3a283654"
+          }
+        },
+        {
+          "description": "Pad 10 [GND] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 29.4066
+          },
+          "uuid": "1b31ccdd-d693-465b-84a1-495dfc80136b",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.87,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C30",
+          "pos": {
+            "x": 20.87,
+            "y": 28.32
+          },
+          "uuid": "17f9a98c-16aa-4db1-ae29-251425ee1fbb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C30",
+            "uuid": "6516d673-4675-4b65-b78b-d6fa3a283654"
+          }
+        },
+        {
+          "description": "Pad 9 [unconnected-(U2-PC15-Pad9)] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 28.9066
+          },
+          "uuid": "31dbe34b-175b-44a1-b6e4-b7fdc8c6c0af",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.87,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C30",
+          "pos": {
+            "x": 20.87,
+            "y": 28.32
+          },
+          "uuid": "17f9a98c-16aa-4db1-ae29-251425ee1fbb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C30",
+            "uuid": "6516d673-4675-4b65-b78b-d6fa3a283654"
+          }
+        },
+        {
+          "description": "Pad 7 [unconnected-(U2-PC13-Pad7)] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 27.9066
+          },
+          "uuid": "f971bc1a-5c28-4e63-b302-504cbb7a7b30",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 20.87,
+        "y": 28.32
+      },
+      "items": [
+        {
+          "description": "Reference field of C30",
+          "pos": {
+            "x": 20.87,
+            "y": 28.32
+          },
+          "uuid": "17f9a98c-16aa-4db1-ae29-251425ee1fbb",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C30",
+            "uuid": "6516d673-4675-4b65-b78b-d6fa3a283654"
+          }
+        },
+        {
+          "description": "Pad 8 [unconnected-(U2-PC14-Pad8)] of U2 on F.Cu",
+          "pos": {
+            "x": 21.805,
+            "y": 28.4066
+          },
+          "uuid": "93d3e723-6b9b-4921-9a00-cffa50a98933",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 22.41
+      },
+      "items": [
+        {
+          "description": "Reference field of C14",
+          "pos": {
+            "x": 26.48,
+            "y": 22.41
+          },
+          "uuid": "4244a3e6-3f66-4a5d-b51e-16635ab6abd1",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        },
+        {
+          "description": "Pad 96 [/PB9] of U2 on F.Cu",
+          "pos": {
+            "x": 25.48,
+            "y": 23.2316
+          },
+          "uuid": "5fd7084b-f4bc-436e-b467-c169ce06f6c6",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 22.41
+      },
+      "items": [
+        {
+          "description": "Reference field of C14",
+          "pos": {
+            "x": 26.48,
+            "y": 22.41
+          },
+          "uuid": "4244a3e6-3f66-4a5d-b51e-16635ab6abd1",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        },
+        {
+          "description": "Pad 95 [/PB8] of U2 on F.Cu",
+          "pos": {
+            "x": 25.98,
+            "y": 23.2316
+          },
+          "uuid": "5b093e11-7242-4780-bb79-1ddd061786fc",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 22.41
+      },
+      "items": [
+        {
+          "description": "Reference field of C14",
+          "pos": {
+            "x": 26.48,
+            "y": 22.41
+          },
+          "uuid": "4244a3e6-3f66-4a5d-b51e-16635ab6abd1",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        },
+        {
+          "description": "Pad 93 [/PB7] of U2 on F.Cu",
+          "pos": {
+            "x": 26.98,
+            "y": 23.2316
+          },
+          "uuid": "96a19c08-2d5d-4e3b-9146-2063ea01eb40",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 22.41
+      },
+      "items": [
+        {
+          "description": "Reference field of C14",
+          "pos": {
+            "x": 26.48,
+            "y": 22.41
+          },
+          "uuid": "4244a3e6-3f66-4a5d-b51e-16635ab6abd1",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        },
+        {
+          "description": "Pad 94 [/BOOT0] of U2 on F.Cu",
+          "pos": {
+            "x": 26.48,
+            "y": 23.2316
+          },
+          "uuid": "8d90ebd4-3f86-49cd-8d2f-57390a7521f2",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 22.41
+      },
+      "items": [
+        {
+          "description": "Reference field of C14",
+          "pos": {
+            "x": 26.48,
+            "y": 22.41
+          },
+          "uuid": "4244a3e6-3f66-4a5d-b51e-16635ab6abd1",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        },
+        {
+          "description": "Pad 92 [/PB6] of U2 on F.Cu",
+          "pos": {
+            "x": 27.48,
+            "y": 23.2316
+          },
+          "uuid": "aacd3599-154e-48f3-b4c1-0ded6750f2e0",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 26.48,
+        "y": 22.41
+      },
+      "items": [
+        {
+          "description": "Reference field of C14",
+          "pos": {
+            "x": 26.48,
+            "y": 22.41
+          },
+          "uuid": "4244a3e6-3f66-4a5d-b51e-16635ab6abd1",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C14",
+            "uuid": "98814d64-b1a9-4351-8247-cf1743d82abb"
+          }
+        },
+        {
+          "description": "Pad 91 [/PB5] of U2 on F.Cu",
+          "pos": {
+            "x": 27.98,
+            "y": 23.2316
+          },
+          "uuid": "9a764ee5-d253-4bc5-ad8a-97a068c8dc6e",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.57,
+        "y": 22.148
+      },
+      "items": [
+        {
+          "description": "Reference field of TP2",
+          "pos": {
+            "x": 29.57,
+            "y": 22.148
+          },
+          "uuid": "2a6cac46-0879-4b09-b504-79bb5a1e49b8",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        },
+        {
+          "description": "Pad 90 [/PB4] of U2 on F.Cu",
+          "pos": {
+            "x": 28.48,
+            "y": 23.2316
+          },
+          "uuid": "d78dc9f7-79c9-40b2-a153-964f580cdf5d",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.57,
+        "y": 22.148
+      },
+      "items": [
+        {
+          "description": "Reference field of TP2",
+          "pos": {
+            "x": 29.57,
+            "y": 22.148
+          },
+          "uuid": "2a6cac46-0879-4b09-b504-79bb5a1e49b8",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        },
+        {
+          "description": "Pad 86 [unconnected-(U2-PD5-Pad86)] of U2 on F.Cu",
+          "pos": {
+            "x": 30.48,
+            "y": 23.2316
+          },
+          "uuid": "de1dd7ca-5ae6-4dd4-becd-ccfb86911c3e",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 29.57,
+        "y": 22.148
+      },
+      "items": [
+        {
+          "description": "Reference field of TP2",
+          "pos": {
+            "x": 29.57,
+            "y": 22.148
+          },
+          "uuid": "2a6cac46-0879-4b09-b504-79bb5a1e49b8",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "TP2",
+            "uuid": "b7e1815e-df5e-4f56-9aae-e42f7cfe282b"
+          }
+        },
+        {
+          "description": "Pad 87 [unconnected-(U2-PD6-Pad87)] of U2 on F.Cu",
+          "pos": {
+            "x": 29.98,
+            "y": 23.2316
+          },
+          "uuid": "35ad22c6-6e59-4cf8-bde8-eabfb458cc1b",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.93,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R8",
+          "pos": {
+            "x": 34.93,
+            "y": 22.39
+          },
+          "uuid": "23170a12-ca0f-4ca6-abfa-2dccdbe90c3f",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R8",
+            "uuid": "e2a2119e-9cd3-46ac-b80d-8ad4c9f0150e"
+          }
+        },
+        {
+          "description": "Pad 77 [unconnected-(U2-PA15(JTDI)-Pad77)] of U2 on F.Cu",
+          "pos": {
+            "x": 34.98,
+            "y": 23.2316
+          },
+          "uuid": "9696f6e1-025e-4567-9641-2c4092ee8311",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.93,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R8",
+          "pos": {
+            "x": 34.93,
+            "y": 22.39
+          },
+          "uuid": "23170a12-ca0f-4ca6-abfa-2dccdbe90c3f",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R8",
+            "uuid": "e2a2119e-9cd3-46ac-b80d-8ad4c9f0150e"
+          }
+        },
+        {
+          "description": "Pad 78 [/SD_D2] of U2 on F.Cu",
+          "pos": {
+            "x": 34.48,
+            "y": 23.2316
+          },
+          "uuid": "e754b0e0-b0cd-41fe-bfcb-0fe9dd92fa95",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.93,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R8",
+          "pos": {
+            "x": 34.93,
+            "y": 22.39
+          },
+          "uuid": "23170a12-ca0f-4ca6-abfa-2dccdbe90c3f",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R8",
+            "uuid": "e2a2119e-9cd3-46ac-b80d-8ad4c9f0150e"
+          }
+        },
+        {
+          "description": "Pad 79 [/SD_D3] of U2 on F.Cu",
+          "pos": {
+            "x": 33.98,
+            "y": 23.2316
+          },
+          "uuid": "ea010cc4-5da3-436b-8e07-e0e1e458d35e",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Silkscreen clipped by solder mask",
+      "rule": "silk_over_copper",
+      "pos": {
+        "x": 34.93,
+        "y": 22.39
+      },
+      "items": [
+        {
+          "description": "Reference field of R8",
+          "pos": {
+            "x": 34.93,
+            "y": 22.39
+          },
+          "uuid": "23170a12-ca0f-4ca6-abfa-2dccdbe90c3f",
+          "ownership_status": "resolved",
+          "item_kind": "property",
+          "layer": "F.SilkS",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R8",
+            "uuid": "e2a2119e-9cd3-46ac-b80d-8ad4c9f0150e"
+          }
+        },
+        {
+          "description": "Pad 76 [/SWCLK] of U2 on F.Cu",
+          "pos": {
+            "x": 35.48,
+            "y": 23.2316
+          },
+          "uuid": "af9630f5-97b4-4dba-839d-1b292cee82e9",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "U2",
+            "uuid": "3c22ea6a-b389-4196-a3d3-6b837760010a"
+          }
+        }
+      ]
+    }
+  ],
+  "unconnected_items": [],
+  "schematic_parity": []
+}

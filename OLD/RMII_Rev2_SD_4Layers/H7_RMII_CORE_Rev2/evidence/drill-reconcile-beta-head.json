@@ -1,0 +1,36 @@
+[
+  {
+    "board": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\beta11\\H7_RMII_CORE_Rev1.kicad_pcb",
+    "board_objects": 187,
+    "board_objects_with_no_hole": [],
+    "drill": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\beta11\\fab\\drill\\H7_RMII_CORE_Rev1-PTH.drl",
+    "drill_lines": 187,
+    "drill_positions": 187,
+    "drill_slots": 4,
+    "holes_with_no_board_object": [],
+    "kicad": "10.0.8",
+    "kind": "PTH",
+    "pads_plated": 57,
+    "pads_slot_drilled": 4,
+    "pads_unplated": 4,
+    "reconciles": true,
+    "vias": 130
+  },
+  {
+    "board": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\beta11\\H7_RMII_CORE_Rev1.kicad_pcb",
+    "board_objects": 4,
+    "board_objects_with_no_hole": [],
+    "drill": "C:\\Users\\Fabio\\AppData\\Local\\Temp\\opencode\\beta11\\fab\\drill\\H7_RMII_CORE_Rev1-NPTH.drl",
+    "drill_lines": 4,
+    "drill_positions": 4,
+    "drill_slots": 0,
+    "holes_with_no_board_object": [],
+    "kicad": "10.0.8",
+    "kind": "NPTH",
+    "pads_plated": 57,
+    "pads_slot_drilled": 4,
+    "pads_unplated": 4,
+    "reconciles": true,
+    "vias": 130
+  }
+]

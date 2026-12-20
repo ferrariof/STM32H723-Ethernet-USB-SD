@@ -1,0 +1,45 @@
+[
+  {
+    "board": "C:\\Users\\Fabio\\Nextcloud\\Projects\\160_H7_RMII\\RMII_SD_Rev1\\hw\\H7_RMII_CORE_Rev1.kicad_pcb",
+    "board_objects": 188,
+    "board_objects_with_no_hole": [
+      "via 3V3 @ (9.267655, 31.448306)",
+      "via /RXD0_M @ (25.63, 32.74)",
+      "via /TD_P @ (10.123613, 24.703823)"
+    ],
+    "drill": "C:\\Users\\Fabio\\Nextcloud\\Projects\\160_H7_RMII\\RMII_SD_Rev1\\hw\\fab\\drill\\H7_RMII_CORE_Rev1-PTH.drl",
+    "drill_lines": 186,
+    "drill_positions": 186,
+    "drill_slots": 4,
+    "holes_with_no_board_object": [
+      [
+        8.8,
+        31.311
+      ]
+    ],
+    "kicad": "10.0.8",
+    "kind": "PTH",
+    "pads_plated": 57,
+    "pads_slot_drilled": 4,
+    "pads_unplated": 4,
+    "reconciles": false,
+    "vias": 131
+  },
+  {
+    "board": "C:\\Users\\Fabio\\Nextcloud\\Projects\\160_H7_RMII\\RMII_SD_Rev1\\hw\\H7_RMII_CORE_Rev1.kicad_pcb",
+    "board_objects": 4,
+    "board_objects_with_no_hole": [],
+    "drill": "C:\\Users\\Fabio\\Nextcloud\\Projects\\160_H7_RMII\\RMII_SD_Rev1\\hw\\fab\\drill\\H7_RMII_CORE_Rev1-NPTH.drl",
+    "drill_lines": 4,
+    "drill_positions": 4,
+    "drill_slots": 0,
+    "holes_with_no_board_object": [],
+    "kicad": "10.0.8",
+    "kind": "NPTH",
+    "pads_plated": 57,
+    "pads_slot_drilled": 4,
+    "pads_unplated": 4,
+    "reconciles": true,
+    "vias": 131
+  }
+]
