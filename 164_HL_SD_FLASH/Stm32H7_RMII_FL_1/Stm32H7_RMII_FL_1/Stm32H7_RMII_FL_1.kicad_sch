@@ -4262,6 +4262,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Pack04"
 			(pin_names
 				(offset 0)
@@ -10714,6 +10915,12 @@
 		(uuid "37958b9f-8fdd-4900-9659-cb7de7577939")
 	)
 	(junction
+		(at 331.47 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "476c4528-508c-48b9-b4c1-e21b400e6e4f")
+	)
+	(junction
 		(at 255.27 196.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10882,10 +11089,6 @@
 		(uuid "7b006908-e693-454b-81f9-36fbb91d32c8")
 	)
 	(no_connect
-		(at 173.99 52.07)
-		(uuid "7b439004-d2bf-4b4a-8493-c9738385d9ca")
-	)
-	(no_connect
 		(at 267.97 231.14)
 		(uuid "8312c3b2-6bf5-42a9-88be-d254a06f14cb")
 	)
@@ -10932,10 +11135,6 @@
 	(no_connect
 		(at 173.99 64.77)
 		(uuid "c711f161-d898-404a-858c-9b0d8b41a4ca")
-	)
-	(no_connect
-		(at 234.95 153.67)
-		(uuid "dcdcfcb8-0b4c-4eb2-8720-8ffdf9e0821f")
 	)
 	(no_connect
 		(at 267.97 198.12)
@@ -12445,6 +12644,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 22.86) (xy 331.47 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "886fed7e-9132-4bbb-b38f-5f38946e1d5a")
+	)
+	(wire
+		(pts
 			(xy 207.01 233.68) (xy 208.28 233.68)
 		)
 		(stroke
@@ -12932,6 +13141,16 @@
 			(type default)
 		)
 		(uuid "b3ef380c-386d-415d-8b5b-83ae72049e18")
+	)
+	(wire
+		(pts
+			(xy 344.17 20.32) (xy 344.17 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3fc9138-e1ad-4b62-8523-4e02eff6e5eb")
 	)
 	(wire
 		(pts
@@ -13492,6 +13711,16 @@
 			(type default)
 		)
 		(uuid "e365d3da-2a46-415f-99ba-2edc03371beb")
+	)
+	(wire
+		(pts
+			(xy 331.47 21.59) (xy 331.47 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e398a817-bb37-4999-bccd-fe0c5d57eb64")
 	)
 	(wire
 		(pts
@@ -14663,6 +14892,16 @@
 		)
 		(uuid "c752fc7a-e8b1-4a61-883f-873f3c33d522")
 	)
+	(label "TOGGLE"
+		(at 344.17 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb59959a-6f9a-4271-95ab-a9ff7f789cb5")
+	)
 	(label "RXD1_M"
 		(at 180.34 265.43 90)
 		(effects
@@ -14742,6 +14981,16 @@
 			(justify left)
 		)
 		(uuid "e3e46ba0-0aea-49d1-8557-f78a36eed5e0")
+	)
+	(label "TOGGLE"
+		(at 234.95 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e64703bb-8823-41dd-a6d7-09137d178385")
 	)
 	(label "X1_PHY_X1"
 		(at 29.21 135.89 180)
@@ -15770,6 +16019,98 @@
 			(project "Stm32H7_RMII_FL_1"
 				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
 					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 331.47 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "022c6a6c-150c-4669-8880-fa018b1084c8")
+		(property "Reference" "R13"
+			(at 330.24 35.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 329.36 37.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 331.47 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 331.47 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "USB-C CC2 pulldown (UFP, 500 mA)"
+			(at 331.47 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76313aef-d699-4d41-99b2-b7ca62ef361d")
+		)
+		(pin "2"
+			(uuid "7e207b14-4db4-4ab5-9083-696b2b26fc7f")
+		)
+		(instances
+			(project "Stm32H7_RMII_FL_1"
+				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -20732,6 +21073,87 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 344.17 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39242df7-1960-4f3e-8e7f-2ee6df43b6fb")
+		(property "Reference" "#PWR0143"
+			(at 344.17 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 344.17 41.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 344.17 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 344.17 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 344.17 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "def6c5ad-ee3a-4120-9472-060877ce1056")
+		)
+		(instances
+			(project "Stm32H7_RMII_FL_1"
+				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
+					(reference "#PWR0143")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 105.41 101.6 0)
 		(unit 1)
@@ -22870,7 +23292,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 209.55 16.51 0)
+			(at 214.63 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26951,6 +27373,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 331.47 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ac140c5-8f9f-494f-bbea-504017c98b0f")
+		(property "Reference" "#PWR071"
+			(at 331.47 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3V3"
+			(at 331.47 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\""
+			(at 331.47 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3636f1d7-95e9-49cd-823f-e890752d5243")
+		)
+		(instances
+			(project "Stm32H7_RMII_FL_1"
+				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 59.69 104.14 0)
 		(unit 1)
@@ -29185,6 +29686,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 344.17 33.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9916a2c-a7f4-4ecb-ac60-c9419077e4f1")
+		(property "Reference" "D2"
+			(at 347.98 33.3374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 347.98 35.8774 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 344.17 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 344.17 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 344.17 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 344.17 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ced62938-bd99-43cd-96f6-ba18b0f8e916")
+		)
+		(pin "2"
+			(uuid "f849322d-445c-4b16-b90d-3169c3150608")
+		)
+		(instances
+			(project "Stm32H7_RMII_FL_1"
+				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 165.1 269.24 0)
 		(unit 1)
@@ -30213,6 +30807,87 @@
 			(project "Stm32H7_RMII_FL_1"
 				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
 					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 331.47 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb4b0bee-a65b-4feb-8d24-adbb28577536")
+		(property "Reference" "#PWR0141"
+			(at 331.47 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 331.47 42.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 331.47 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eaa852ae-6d58-4eb6-8a7a-26400b2e5932")
+		)
+		(instances
+			(project "Stm32H7_RMII_FL_1"
+				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -32596,6 +33271,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 331.47 34.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee21fb84-980d-497c-99a2-609bfdc957e8")
+		(property "Reference" "D1"
+			(at 335.28 34.6074 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 335.28 37.1474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 331.47 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 331.47 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 331.47 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c83f6b00-2a43-4ed4-8984-53e4b8b28bbf")
+		)
+		(pin "2"
+			(uuid "ac8b8dc0-0343-4993-bf13-44ce68c9ede0")
+		)
+		(instances
+			(project "Stm32H7_RMII_FL_1"
+				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 321.31 133.35 90)
 		(unit 1)
@@ -33357,6 +34125,98 @@
 			(project "Stm32H7_RMII_FL_1"
 				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 344.17 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd68f26b-f30d-459f-b7de-99bff4b807ed")
+		(property "Reference" "R10"
+			(at 342.94 34.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 342.06 36.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 344.17 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 344.17 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 344.17 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "USB-C CC2 pulldown (UFP, 500 mA)"
+			(at 344.17 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86dc605c-f5db-4d1d-a9db-7a92610ec1c3")
+		)
+		(pin "2"
+			(uuid "b0056004-6942-4d36-a6e9-aa800b9c1e94")
+		)
+		(instances
+			(project "Stm32H7_RMII_FL_1"
+				(path "/8dcfcaf6-481e-4196-8fd8-0a631728454f"
+					(reference "R10")
 					(unit 1)
 				)
 			)

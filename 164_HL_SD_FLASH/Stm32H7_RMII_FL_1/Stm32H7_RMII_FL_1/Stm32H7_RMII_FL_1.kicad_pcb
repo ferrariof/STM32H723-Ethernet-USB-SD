@@ -5760,7 +5760,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PC15-Pad9)")
 			(pinfunction "PC15_9")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "31dbe34b-175b-44a1-b6e4-b7fdc8c6c0af")
 		)
 		(pad "10" smd roundrect
@@ -6198,7 +6198,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U2-PB14-Pad53)")
+			(net "/TOGGLE")
 			(pinfunction "PB14_53")
 			(pintype "bidirectional")
 			(uuid "a48bcb93-c63e-45d6-911c-cdcf1228584d")
@@ -6640,7 +6640,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PE0-Pad97)")
 			(pinfunction "PE0_97")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "d883649b-3b68-4517-8996-b55ea0f54989")
 		)
 		(pad "98" smd roundrect
@@ -7362,6 +7362,228 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "4fe1ea3a-3b8d-417d-947c-2a9a90116098")
+		(at 160.035 106.83 180)
+		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(tags "LED")
+		(property "Reference" "D2"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(uuid "62780fd8-663e-4205-8b5e-c1a98c129ab0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(uuid "308f965c-6a06-4a48-9808-2dbdc3e5ad38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46e56405-680a-42a3-9948-eb48508773a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55a18abb-9342-4bcd-be4f-a8ddd0bc3582")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c4f81665-7b6b-492a-9295-c368338d6b73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a448341-2c5d-42f2-b4ef-c4945e615375")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(path "/b9916a2c-a7f4-4ecb-ac60-c9419077e4f1")
+		(sheetname "/")
+		(sheetfile "Stm32H7_RMII_FL_1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1 -0.96)
+			(end -1.685 -0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fd7914b9-5436-43ac-a863-421df3dc4e02")
+		)
+		(fp_line
+			(start -1.685 0.96)
+			(end 1 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3bf03417-87aa-45c1-9a16-bc719ed65044")
+		)
+		(fp_line
+			(start -1.685 -0.96)
+			(end -1.685 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e0ce8f63-8d53-4c36-9c0b-4320d5665e76")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8eb19ba0-c241-439a-aad7-90dd078ed6a4")
+		)
+		(fp_line
+			(start 1 0.6)
+			(end 1 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4b184008-7c91-4954-ba83-0c1e0e13add0")
+		)
+		(fp_line
+			(start 1 -0.6)
+			(end -0.7 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0887aa32-e871-4399-b612-57b3fd5590a3")
+		)
+		(fp_line
+			(start -0.7 -0.6)
+			(end -1 -0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6eaf8dbe-aec4-4db3-b770-ccbca490481e")
+		)
+		(fp_line
+			(start -1 0.6)
+			(end 1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "776a66d7-efc0-40a3-94be-feff7f8aef3b")
+		)
+		(fp_line
+			(start -1 -0.3)
+			(end -1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f3e6dbc9-21a4-471a-bc3a-f010b7069e6d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ca871cea-4da2-412c-96e6-2dc782e99055")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9375 0 180)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "d8c74abf-a489-4129-b406-031e75570a92")
+		)
+		(pad "2" smd roundrect
+			(at 0.9375 0 180)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D2-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "0c465d89-c102-47e0-b8cf-651c5572fac9")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11032,6 +11254,177 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "73576230-98e8-40d7-b4ec-ec97ec1cf71d")
+		(at 157.27 109.85)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R13"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "fa1d9954-55b9-43dd-abe1-980a71078bcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "b62fc60a-48d9-4141-8628-f8ac971c3ba1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9deec865-0c68-4272-9a03-695c38a9a39d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d40130b2-a380-4e6a-a026-2c563a5876b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "27e9e5c0-be1f-441b-8ae7-9559edffcbe8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Comment" "USB-C CC2 pulldown (UFP, 500 mA)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7fc17af7-9ae4-4153-b78e-755eab4c13e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/022c6a6c-150c-4669-8880-fa018b1084c8")
+		(sheetname "/")
+		(sheetfile "Stm32H7_RMII_FL_1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4d0452d4-54f7-40e2-abbf-24b9c20ac0a4")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4bae8ded-3ad4-450d-bfc9-7a05e1cadb00")
+		)
+		(fp_rect
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e4b101b9-b0d4-47c1-bc05-a8f59c507b79")
+		)
+		(fp_rect
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "620f4443-4efe-4a06-969d-2e56ac9b5f98")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "6c340d2d-2d03-49ab-9fb6-3a9162f4df72")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "3V3")
+			(pintype "passive")
+			(uuid "4f45091c-2c58-4143-a7e0-1fcce0a10885")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D1-A)")
+			(pintype "passive")
+			(uuid "614939ca-fbc9-4643-8cb1-bc2febf373ea")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18247,6 +18640,177 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "a3002d85-ee9c-4f42-ba1a-d9f4a6d03ed9")
+		(at 157.38 106.98)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R10"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "035fd0c6-8501-4fd7-84c9-2e29ca7bfba6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "3610fb27-f400-4fae-9c27-7d4e561b83ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59794a87-d0cd-47df-9d0e-934ebf7199b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d086013c-50e5-4bb2-9875-cbaed9ae0a10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "84c79f59-dd42-46e5-80f0-7e58d9d95580")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Comment" "USB-C CC2 pulldown (UFP, 500 mA)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5021017d-1ad5-4965-bfc3-fb516d097edd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/fd68f26b-f30d-459f-b7de-99bff4b807ed")
+		(sheetname "/")
+		(sheetfile "Stm32H7_RMII_FL_1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1a4fab27-11ad-4413-8ef8-3921bdc2f6e8")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3ec2f8cd-2a10-4b6d-840e-649c80a0ea21")
+		)
+		(fp_rect
+			(start -0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d0d15bc3-396d-480b-b095-c4eba88c36d0")
+		)
+		(fp_rect
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "8670bdba-465e-4b3c-b771-06a2ccd14c4a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3af1f281-842f-474b-97a6-8fe64ada6407")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/TOGGLE")
+			(pintype "passive")
+			(uuid "f5de7b5d-62ce-4023-8839-b05c92e56b62")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D2-A)")
+			(pintype "passive")
+			(uuid "58e07d9c-e57c-4f47-bf4d-9be090a87127")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a7e7a7a2-0613-470c-811c-0650577e832a")
@@ -23277,6 +23841,228 @@
 			)
 		)
 	)
+	(footprint "LED_SMD:LED_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "f5a51027-8065-4efc-8f22-03e3cf9f976a")
+		(at 160.035 109.87 180)
+		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(tags "LED")
+		(property "Reference" "D1"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(uuid "508704c4-397c-48dd-98e8-37a01429d511")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(uuid "563e5649-839d-448c-adac-18495c733d06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dd5282c-57ff-41c3-b83d-be5a5d4d71f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb4e24c8-b89c-4d17-9627-3bce8d6dc4e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1aac7420-8180-480a-b3d4-81d916620d8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f7af124-ae39-4033-87ca-8ba5481936cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(path "/ee21fb84-980d-497c-99a2-609bfdc957e8")
+		(sheetname "/")
+		(sheetfile "Stm32H7_RMII_FL_1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1 -0.96)
+			(end -1.685 -0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d926cc8f-e007-4c4f-94ca-68df9d091c35")
+		)
+		(fp_line
+			(start -1.685 0.96)
+			(end 1 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6f4d9eb1-c085-4163-bde3-0240b7791776")
+		)
+		(fp_line
+			(start -1.685 -0.96)
+			(end -1.685 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b7b730bf-4e45-4594-bda6-f864c768b00c")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5d8a6081-257c-4fdf-afe9-bf71da093d0f")
+		)
+		(fp_line
+			(start 1 0.6)
+			(end 1 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "391132f9-6071-41f7-b4f0-de50a4cf455b")
+		)
+		(fp_line
+			(start 1 -0.6)
+			(end -0.7 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f29e9d5c-3475-41b9-809f-d10acc0c916b")
+		)
+		(fp_line
+			(start -0.7 -0.6)
+			(end -1 -0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f3616efb-3c51-4636-b4fd-09e16094f9ff")
+		)
+		(fp_line
+			(start -1 0.6)
+			(end 1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c4289ca8-1bcc-45a9-8fbf-d57aae0ce683")
+		)
+		(fp_line
+			(start -1 -0.3)
+			(end -1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4446c656-979b-406b-9873-d0cb08f3195a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3cb14897-187c-4695-94a5-adebda6f6815")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9375 0 180)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "a08fc238-1c36-4421-8367-6689a7d066f6")
+		)
+		(pad "2" smd roundrect
+			(at 0.9375 0 180)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D1-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "f7a7c022-07bb-4d2f-ad37-b2babd5eaf16")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f6f6d86d-356d-4d40-a285-ffc2641dbab9")
@@ -24646,6 +25432,14 @@
 		(uuid "0e83603d-726d-43da-8dbb-c014fa571c84")
 	)
 	(segment
+		(start 156.76 109.99)
+		(end 156.29 110.46)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "0f8e7a84-dcd8-4858-b0a6-5132d9cdf51c")
+	)
+	(segment
 		(start 162.48 91.45)
 		(end 163.55 91.45)
 		(width 0.4)
@@ -24878,6 +25672,14 @@
 		(uuid "7f23800d-68da-4c2d-a08d-4c1d8a51c803")
 	)
 	(segment
+		(start 154.55 110.56)
+		(end 154.55 111.15)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "7f3abbb4-a6f5-4bba-85af-d8d6cb989d74")
+	)
+	(segment
 		(start 158.5025 115.935)
 		(end 159.925 115.935)
 		(width 0.2)
@@ -24990,6 +25792,14 @@
 		(uuid "abfd9271-0d34-4663-b142-f44386f1099d")
 	)
 	(segment
+		(start 154.65 110.46)
+		(end 154.55 110.56)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "ac18459b-57c2-4968-b0c4-9cb1a324c06c")
+	)
+	(segment
 		(start 153.1584 111.12)
 		(end 153 110.9616)
 		(width 0.2)
@@ -25004,6 +25814,14 @@
 		(layer "F.Cu")
 		(net "3V3")
 		(uuid "b2219d77-fb60-476c-90b4-b695626e22cc")
+	)
+	(segment
+		(start 156.76 109.85)
+		(end 156.76 109.99)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "b68e8b07-3d9e-4e25-b95c-05f53753f200")
 	)
 	(segment
 		(start 135.93 105.96)
@@ -25108,6 +25926,14 @@
 		(layer "F.Cu")
 		(net "3V3")
 		(uuid "e76c65f7-2bba-424d-af8d-8a7dae82588b")
+	)
+	(segment
+		(start 156.29 110.46)
+		(end 154.65 110.46)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "e9014749-e0d4-42f5-8909-c9ca1edc86f6")
 	)
 	(segment
 		(start 164.39 91.45)
@@ -25462,6 +26288,14 @@
 		(uuid "1ab4e871-1e98-43a0-9d27-d6da34f3639f")
 	)
 	(segment
+		(start 160.9725 108.37)
+		(end 161.55 108.37)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "1f3f1905-bf60-42bf-ab7c-eaeb2b22d74b")
+	)
+	(segment
 		(start 158.44 120.01)
 		(end 158.46 120.03)
 		(width 0.2)
@@ -25476,6 +26310,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "21b91bfb-7a08-4f1e-b5a1-75978dc0a57b")
+	)
+	(segment
+		(start 160.9725 109.87)
+		(end 160.9725 108.37)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "23c17570-8dcb-4909-a10d-a5be1cee34dc")
 	)
 	(segment
 		(start 161.665 81.745)
@@ -25676,6 +26518,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "625fc5ae-c8a5-4cc7-9976-e40c73b865f9")
+	)
+	(segment
+		(start 161.55 108.37)
+		(end 161.58 108.34)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "62ac6457-d82e-44d5-9e4e-1a016c7c1baa")
 	)
 	(segment
 		(start 139.9784 110.9616)
@@ -25924,6 +26774,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "905a14e9-b682-4cf2-b4dc-f2eb201e91f8")
+	)
+	(segment
+		(start 160.9725 108.37)
+		(end 160.9725 106.83)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "9236d32e-2d31-4e91-8adf-8af00ba18999")
 	)
 	(segment
 		(start 167.035 102.73)
@@ -26356,6 +27214,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "69f13e4c-11c4-4596-8b3d-64289adc4567")
+	)
+	(via
+		(at 161.58 108.34)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "6f773c82-8806-42c9-9346-80b321936b17")
 	)
 	(via
 		(at 161.32 92.39)
@@ -32820,6 +33686,62 @@
 		(layer "F.Cu")
 		(net "Net-(J2-LEDG_K)")
 		(uuid "ad7b8ec5-a056-49ba-a34c-256cf733dd98")
+	)
+	(segment
+		(start 158.9475 106.98)
+		(end 159.0975 106.83)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D2-A)")
+		(uuid "429c7c6d-a9ca-4657-baa1-4040d609c36e")
+	)
+	(segment
+		(start 157.89 106.98)
+		(end 158.9475 106.98)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D2-A)")
+		(uuid "4edcc364-3c58-4ab3-b395-c20027b86555")
+	)
+	(segment
+		(start 156.87 107.54)
+		(end 156.87 106.98)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TOGGLE")
+		(uuid "5ac334d8-ba21-437f-b77c-8d2c566007d0")
+	)
+	(segment
+		(start 154.675 108.2866)
+		(end 156.1234 108.2866)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TOGGLE")
+		(uuid "b9afadaa-bd13-418d-b24e-0d9df3a1a8cb")
+	)
+	(segment
+		(start 156.1234 108.2866)
+		(end 156.87 107.54)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TOGGLE")
+		(uuid "d3c946ae-2b33-4f96-99bc-7ee715665e5a")
+	)
+	(segment
+		(start 159.0775 109.85)
+		(end 159.0975 109.87)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "22dc32f3-87ea-4489-95a3-ce5a8ba61b5d")
+	)
+	(segment
+		(start 157.78 109.85)
+		(end 159.0775 109.85)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "6944e7bb-5c32-4410-860f-aa4fc175fbfe")
 	)
 	(zone
 		(net "GND")
