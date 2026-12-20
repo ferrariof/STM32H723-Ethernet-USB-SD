@@ -26,4 +26,5 @@ Both 25MHz crystals are populated;
 
 Printable housing
 
-<img width="694" height="483" alt="image" src="https://github.com/user-attachments/assets/3b9573c6-da95-4f36-89f3-169d2755827d" />
+<img width="606" height="466" alt="image" src="https://github.com/user-attachments/assets/439e97eb-909a-4eae-af43-5ac46f36c307" />
+
