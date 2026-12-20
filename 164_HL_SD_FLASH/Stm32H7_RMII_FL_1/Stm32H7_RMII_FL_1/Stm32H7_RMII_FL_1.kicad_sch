@@ -10820,6 +10820,16 @@
 		)
 		(uuid "b46eb06c-67a4-48ae-852c-677b5944ceda")
 	)
+	(text "SPI4\n"
+		(exclude_from_sim no)
+		(at 293.624 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b89fade3-424c-45ca-a49e-5325f2d87e07")
+	)
 	(text "AD1IN3"
 		(exclude_from_sim no)
 		(at 291.846 148.844 0)
@@ -11005,20 +11015,12 @@
 		(uuid "ffb78eae-5732-407f-b3a6-c752ea8a3600")
 	)
 	(no_connect
-		(at 173.99 57.15)
-		(uuid "04e4ffe4-4a7b-41a1-8b75-1e2bb5e74621")
-	)
-	(no_connect
 		(at 173.99 118.11)
 		(uuid "0592f7e3-ad65-4c98-8247-fed14b0126fe")
 	)
 	(no_connect
 		(at 234.95 110.49)
 		(uuid "078639d4-c359-484c-88e6-c508f63ad4ed")
-	)
-	(no_connect
-		(at 173.99 90.17)
-		(uuid "08e7abff-2d8d-421a-8fb8-3f80c51cab66")
 	)
 	(no_connect
 		(at 267.97 200.66)
@@ -11031,10 +11033,6 @@
 	(no_connect
 		(at 173.99 102.87)
 		(uuid "11ae3ce7-6db5-4c3e-8069-626a487e9d65")
-	)
-	(no_connect
-		(at 173.99 82.55)
-		(uuid "1410d283-154d-43d2-8ae0-ddcbf28dcf7e")
 	)
 	(no_connect
 		(at 173.99 107.95)
@@ -11081,10 +11079,6 @@
 		(uuid "69da8659-ce0a-4e08-85ed-6a26d0f45f8f")
 	)
 	(no_connect
-		(at 173.99 87.63)
-		(uuid "72e6ebb6-fe85-4953-8039-1dc3229d2021")
-	)
-	(no_connect
 		(at 234.95 133.35)
 		(uuid "7b006908-e693-454b-81f9-36fbb91d32c8")
 	)
@@ -11099,10 +11093,6 @@
 	(no_connect
 		(at 234.95 52.07)
 		(uuid "9c812e3e-79c6-4f3d-86e4-2ed605dcca90")
-	)
-	(no_connect
-		(at 173.99 85.09)
-		(uuid "a1a28b78-df3b-471a-8b84-5bb827696033")
 	)
 	(no_connect
 		(at 372.11 130.81)
@@ -11131,10 +11121,6 @@
 	(no_connect
 		(at 173.99 59.69)
 		(uuid "c6ecbc64-8c6f-47e7-8264-6052cc98ac81")
-	)
-	(no_connect
-		(at 173.99 64.77)
-		(uuid "c711f161-d898-404a-858c-9b0d8b41a4ca")
 	)
 	(no_connect
 		(at 267.97 198.12)
@@ -11471,6 +11457,16 @@
 			(type default)
 		)
 		(uuid "16b66800-6753-4fc8-8359-1f85f6b0439a")
+	)
+	(polyline
+		(pts
+			(xy 289.56 94.234) (xy 289.56 101.092)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1791c868-8573-4bb3-9837-c08e13ec3f90")
 	)
 	(wire
 		(pts
@@ -11944,6 +11940,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 82.55) (xy 173.99 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d79040c-3a8c-476c-9e6b-3a839eeb87ad")
+	)
+	(wire
+		(pts
 			(xy 269.24 81.28) (xy 281.94 81.28)
 		)
 		(stroke
@@ -12141,6 +12147,16 @@
 			(type default)
 		)
 		(uuid "53c8655b-c7c0-4a4b-8499-8d13e45384e7")
+	)
+	(wire
+		(pts
+			(xy 167.64 64.77) (xy 173.99 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55537bbb-29e8-4dd4-a871-ed610b1db3e4")
 	)
 	(wire
 		(pts
@@ -12491,6 +12507,26 @@
 			(type default)
 		)
 		(uuid "762284c4-69c8-4441-a891-8d1aee68c9e9")
+	)
+	(wire
+		(pts
+			(xy 167.64 57.15) (xy 173.99 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "767468f1-b24f-4a30-8aa6-3ba42677d304")
+	)
+	(wire
+		(pts
+			(xy 163.83 87.63) (xy 173.99 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "779d603b-044f-4e36-a8a0-6e042dee030c")
 	)
 	(wire
 		(pts
@@ -13484,6 +13520,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 67.31) (xy 173.99 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cad348f9-3eec-44d5-a2c2-fb0821bac114")
+	)
+	(wire
+		(pts
 			(xy 173.99 44.45) (xy 172.72 44.45)
 		)
 		(stroke
@@ -13541,6 +13587,16 @@
 			(type default)
 		)
 		(uuid "d32a699c-76d9-489e-8d60-fc27dc66dc0b")
+	)
+	(wire
+		(pts
+			(xy 163.83 90.17) (xy 173.99 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d47a6a29-309c-4518-94df-f6ab68bd2b4e")
 	)
 	(wire
 		(pts
@@ -13751,6 +13807,16 @@
 			(type default)
 		)
 		(uuid "e5e4f7f1-01eb-4dec-9970-6e586dfa68da")
+	)
+	(wire
+		(pts
+			(xy 163.83 85.09) (xy 173.99 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6288f09-afd6-4c4f-b599-a096713fd69a")
 	)
 	(wire
 		(pts
@@ -15134,6 +15200,17 @@
 		)
 		(uuid "024dadf1-1ba6-45b3-8e47-e67b7efbaeee")
 	)
+	(hierarchical_label "PE5"
+		(shape input)
+		(at 167.64 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "03eaffad-29d3-4bc5-9005-e0a0045aedd6")
+	)
 	(hierarchical_label "PA0"
 		(shape input)
 		(at 236.22 29.21 0)
@@ -15497,6 +15574,17 @@
 		)
 		(uuid "96bd89ce-28a8-419c-a2fe-97840938d175")
 	)
+	(hierarchical_label "PE12"
+		(shape input)
+		(at 163.83 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "98d40ec0-c80b-4074-a9fa-1de11a3d648c")
+	)
 	(hierarchical_label "PD13"
 		(shape input)
 		(at 162.56 128.27 180)
@@ -15596,6 +15684,17 @@
 		)
 		(uuid "ab9732e2-ce59-4545-be68-959f1d535050")
 	)
+	(hierarchical_label "PE6"
+		(shape input)
+		(at 167.64 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac1761d4-5e28-4332-819e-cbb98c7fac18")
+	)
 	(hierarchical_label "PE7"
 		(shape input)
 		(at 109.22 55.88 180)
@@ -15617,6 +15716,17 @@
 			(justify left)
 		)
 		(uuid "c0eaf71b-83f4-45c7-bdda-69981ac2d9e5")
+	)
+	(hierarchical_label "PE15"
+		(shape input)
+		(at 163.83 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c3353206-32e1-4f37-8db8-d3f9f46ee546")
 	)
 	(hierarchical_label "PB1"
 		(shape input)
@@ -15684,6 +15794,17 @@
 		)
 		(uuid "d375303d-f2c4-4041-a5cf-eadcc9cdf64d")
 	)
+	(hierarchical_label "PE14"
+		(shape input)
+		(at 163.83 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d5c4ba0d-a311-4b9a-b5cd-c05500161489")
+	)
 	(hierarchical_label "5V_IN"
 		(shape input)
 		(at 53.34 22.86 90)
@@ -15749,6 +15870,28 @@
 			(justify left)
 		)
 		(uuid "ea4122d7-7c1d-48a0-8d0a-e882850c613c")
+	)
+	(hierarchical_label "PE13"
+		(shape input)
+		(at 163.83 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ebca2b85-2424-4b3c-a54c-ae36d3ce0792")
+	)
+	(hierarchical_label "PE2"
+		(shape input)
+		(at 167.64 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ef21d0c9-23ba-4b04-ba95-0deb1e8fd7cd")
 	)
 	(hierarchical_label "PA4"
 		(shape input)
