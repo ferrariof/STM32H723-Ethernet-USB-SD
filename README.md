@@ -1,7 +1,7 @@
 
 # STM32H723 Ethernet, USB, SD Card, and Flash Board
 
-A compact KiCad development board built around the **STM32H723VETx** microcontroller and **LAN8720A** RMII Ethernet PHY.
+A compact KiCad development board built around the **STM32H723VGT6** microcontroller and **LAN8720A** RMII Ethernet PHY.
 
 It is suitable both as a standalone embedded system and as a hardware base for larger designs.
 
