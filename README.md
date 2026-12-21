@@ -7,7 +7,7 @@ It is suitable both as a standalone embedded system and as a hardware base for l
 
 ## Features
 
-- STM32H723VETx microcontroller
+- STM32H723VGT6 microcontroller
 - LAN8720A 10/100 Mbps Ethernet PHY with RMII interface
 - USB
 - MicroSD card
