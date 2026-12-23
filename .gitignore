@@ -1,0 +1,9 @@
+# KiCad backup and cache files
+*.kicad_prl
+fp-info-cache
+~$*
+
+# Local build and test output
+build/
+Temporary/
+*.log
